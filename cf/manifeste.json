@@ -1,16 +1,16 @@
 {
 "/404.html": [
-"e9e94933ec0001a7b955128deffff2dc",
+"7fc79966a340fe427a9ec08def25976e",
 4031,
 "text/html; charset=utf-8"
 ],
 "/agents.html": [
-"a34ac3318b175b81d1b1a41a36a55421",
+"e06fead251da29c8a291e899e315d5ec",
 19308,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"1909b74869b30e282ea1cccbc8ab1735",
+"d4307811996bd5b5a497e6bbb4e6fd4e",
 21145,
 "text/html; charset=utf-8"
 ],
@@ -50,7 +50,7 @@
 "text/javascript; charset=utf-8"
 ],
 "/commercants.html": [
-"1e37b4f430ceecaed57f78ef39f71aa8",
+"d832743edbaf3cc653b039edf41d13c9",
 17663,
 "text/html; charset=utf-8"
 ],
@@ -80,8 +80,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
-"b450e03a07e8c6d6666eb6953d1f51ef",
-7952,
+"67419401b937477a38664e65f785944e",
+8126,
 "text/css; charset=utf-8"
 ],
 "/css/univers.css": [
@@ -90,7 +90,7 @@
 "text/css; charset=utf-8"
 ],
 "/en/business.html": [
-"82148e824b5d74ce2cd00996b4b2f6bd",
+"1dd1a2852cbdc3f72af6e50b9df010ec",
 15390,
 "text/html; charset=utf-8"
 ],
@@ -235,13 +235,13 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"a023e8dff78ce94882a64975266e13cd",
+"e21e34c366c185875b05455aa57f1534",
 14351,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
-"106e1299fc41fee28fed1d711a0419d5",
-13696,
+"a3cbe6fa8eb87ff26de5205f97dcd577",
+13701,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/commande.js": [
@@ -255,22 +255,22 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"acb6a1d9c281c658c331f53fd623b1fc",
+"849a341f32de2451adf5e054683a7048",
 18379,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"f5cafefebae2db76eb1e8999f3af5697",
+"3e1266fe0cb0477a1d97ecf2fd8ab1e6",
 15796,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"70407d8a79c30166d483da7e524a2263",
+"410b5bdb9ef122739277a374a6a49c16",
 19592,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"80dabb7128e8957bf405d5cf5167ae7b",
+"674af4fbb113beedd8dcf4540ac5913d",
 16714,
 "text/html; charset=utf-8"
 ],
@@ -320,37 +320,37 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"2cd198d9941252aff80947d7cb8e940b",
+"6774e37345eef8aed96e08b883682377",
 9753,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"0fbd6cf47c302d62245550a8c88d42e8",
+"ce21168fd5158cc6b08a8181254696e5",
 9655,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"061b89c87e2fbc06f98b336805005cd2",
+"05051e4deeb7eb843469b285fe2400b2",
 10185,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"68f514721f2a812627db8cfa1cf7e2da",
+"4d13b109b995133de8b8037dfc21fe0b",
 10654,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"3f4c3f320c73b79a25acb18e2c196cbe",
+"e7044a84c7cde7e2d7bdc17925cc3ea6",
 9810,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"f7ee9adbfb5c60771dd28fea5d1d4d40",
+"08aab000ed50821af525da729c379d3e",
 9258,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"633a2dd308fca6e24f2936530f3851d4",
+"7b652cb46a4493b68afe103cf5f64897",
 7681,
 "text/html; charset=utf-8"
 ],
@@ -740,13 +740,13 @@
 "image/webp"
 ],
 "/index.html": [
-"f8fa69d92b5d214b4b982664feda606f",
+"693309498d1f5169701c26898d25cd13",
 18963,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
-"d5ce11bbca5daf07d9514d35fe359e6d",
-16445,
+"195fe2a680e3c3b61b7e4fd1182f9ce8",
+16450,
 "text/javascript; charset=utf-8"
 ],
 "/js/boutique.js": [
@@ -770,12 +770,12 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"2d846c64c5956de8dfcc1065439fc916",
+"051f64dc2284857a5a3abd22744db3ad",
 6590,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"16f44fd5cf2b9c785cbc48f3eba09ad7",
+"af269acc2515cd9fdcd173681f28343b",
 17081,
 "text/html; charset=utf-8"
 ],

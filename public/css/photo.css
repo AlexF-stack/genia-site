@@ -71,3 +71,5 @@ nav .bq{display:inline-flex;align-items:center;gap:8px}nav .bq svg{flex:none}
 @media(max-width:900px){nav:has(.u)>.b.bq{display:inline-grid;place-items:center;min-height:40px;width:40px;padding:0;flex:none}nav .bq span{display:none}}
 @media(max-width:360px){nav .u a{padding:8px 6px!important;font-size:.8rem!important}nav{gap:5px!important}nav:has(.u)>.b.bq{width:36px;min-height:36px}nav>.m img{width:24px}}
 .choix{max-width:100vw}@media(max-width:900px) and (orientation:landscape){.pans{overflow:hidden}}
+@media(min-width:361px) and (max-width:430px){nav{padding-inline:12px;gap:7px!important}nav .u a{padding:8px 8px!important;font-size:.88rem!important}}
+.bnd{overflow:hidden}
