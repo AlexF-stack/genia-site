@@ -14,7 +14,7 @@ document.querySelectorAll('canvas[data-fx]').forEach(cv=>{const x=cv.getContext(
 // lettres (enfants) et lignes (entreprises)
 const k=document.querySelector('.k h1');if(k&&!calme){const s=k.textContent;let i=0;k.setAttribute('aria-label',s);k.innerHTML=s.split(' ').map(w=>'<span class="w" aria-hidden="true">'+[...w].map(c=>`<span class="l" style="--i:${i++}">${c}</span>`).join('')+'</span>').join(' ')}
 // ouverture
-const P=document.querySelector('.pans');if(P){const r=document.querySelector('.robo img'),L=[...P.querySelectorAll('.pte')];
+const P=document.querySelector('.pans');if(P){const r=document.querySelector('.robo .rb'),L=[...P.querySelectorAll('.pte')];
  L.forEach((a,i)=>{a.addEventListener('pointerenter',()=>{if(!calme)r.style.transform=`rotate(${(i-1)*14}deg) scale(1.08)`});a.addEventListener('click',e=>{if(calme||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(P.classList.contains('va'))return;a.classList.add('ok');P.classList.add('va');setTimeout(()=>{location.href=a.getAttribute('href')},760)})});
  P.addEventListener('pointerleave',()=>r.style.transform='');addEventListener('pageshow',()=>{P.classList.remove('va');L.forEach(a=>a.classList.remove('ok'))})}
 // liste d'attente du parcours
