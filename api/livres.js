@@ -1,4 +1,4 @@
-// Livraison des e-books : le PDF ne part qu'après contrôle du paiement chez Kkiapay.
+// Livraison des e-books : le PDF ne part qu'après contrôle du paiement chez FedaPay ou Kkiapay.
 import { get } from '@vercel/blob';
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
@@ -54,9 +54,27 @@ export async function verifier(ref, c = conf(), f = fetch) {
   return livresPour(Number(t.amount), pa);
 }
 
+export const feda = (e = process.env) => ({
+  cle: e.FEDAPAY_SECRET_KEY,
+  // Le mode test est impossible en production : il donnerait les livres gratuitement.
+  base: e.FEDAPAY_SANDBOX === '1' && e.VERCEL_ENV !== 'production' ? 'https://sandbox-api.fedapay.com/v1' : 'https://api.fedapay.com/v1',
+});
+
+// Référence FedaPay : f<numéro>-<secret>. Les numéros se suivent, donc le secret empêche de deviner celle d'un autre.
+export async function verifierFeda(ref, c = feda(), f = fetch) {
+  const m = /^f(\d+)-([0-9a-f]{24})$/.exec(ref);
+  if (!m || !c.cle) return [];
+  const r = await f(`${c.base}/transactions/${m[1]}`, { headers: { authorization: 'Bearer ' + c.cle }, signal: AbortSignal.timeout(15000) });
+  if (r.status === 404) return [];
+  if (!r.ok) throw new Error('fedapay ' + r.status);
+  const o = await r.json(), t = o['v1/transaction'] || o.transaction || o, d = t.custom_metadata || {};
+  if (String(t.id) !== m[1] || !['approved', 'transferred'].includes(t.status) || d.cle !== m[2]) return [];
+  return String(d.panier || '').startsWith('genia.') ? livresPour(Number(t.amount), d.panier) : [];
+}
+
 export async function marquer(octets, ref) {
   const d = await PDFDocument.load(octets), p = await d.embedFont(StandardFonts.Helvetica);
-  d.getPages().forEach((g, i) => i && g.drawText(`Exemplaire ${ref}`, { x: 40, y: 12, size: 6.5, font: p, color: rgb(.42, .35, .47) }));
+  d.getPages().forEach((g, i) => i && g.drawText(`Exemplaire ${ref.split('-')[0]}`, { x: 40, y: 12, size: 6.5, font: p, color: rgb(.42, .35, .47) }));
   return d.save();
 }
 
@@ -64,12 +82,12 @@ const json = (o, s = 200) => Response.json(o, { status: s, headers: { 'cache-con
 
 export async function GET(req) {
   const c = conf(), q = new URL(req.url).searchParams, ref = q.get('ref'), id = q.get('livre'), en = q.get('langue') === 'en';
-  const pret = !!(c.pub && c.priv && c.sec && c.blob);
-  if (!ref) return json(pret ? { pret, cle: c.pub, test: c.test } : { pret });
+  const kk = !!(c.pub && c.priv && c.sec), fe = !!feda().cle, pret = c.blob && (kk || fe);
+  if (!ref) return json(pret && fe ? { pret, mode: 'fedapay' } : pret ? { pret, cle: c.pub, test: c.test } : { pret });
   if (!pret) return json({ erreur: 'attente' }, 503);
   if (!/^[\w-]{6,64}$/.test(ref)) return json({ erreur: 'reference' }, 400);
   let l;
-  try { l = await verifier(ref, c); } catch (e) { console.error(e); return json({ erreur: 'service' }, 502); }
+  try { l = ref[0] === 'f' && ref.includes('-') ? await verifierFeda(ref) : kk ? await verifier(ref, c) : []; } catch (e) { console.error(e); return json({ erreur: 'service' }, 502); }
   if (!l.length) return json({ erreur: 'introuvable' }, 404);
   if (!id) return json({ livres: l });
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
@@ -77,7 +95,7 @@ export async function GET(req) {
     if (AUTRES[id]?.endsWith('.html')) {
       const b = await get(`livres/${id}.html`, { access: 'private' });
       if (!b?.stream) throw new Error('fichier absent : ' + id);
-      const page = (await new Response(b.stream).text()).replace('<!--REF-->', ', référence ' + ref);
+      const page = (await new Response(b.stream).text()).replace('<!--REF-->', ', référence ' + ref.split('-')[0]);
       return new Response(page, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store',
         'content-disposition': `attachment; filename="${AUTRES[id]}"` } });
     }

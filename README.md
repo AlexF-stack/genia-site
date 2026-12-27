@@ -6,8 +6,8 @@ Site statique dans `public/`, livraison des PDF dans `api/livres.js`.
 Sans ces réglages, le bouton d'achat ouvre WhatsApp.
 
 1. Vercel, Storage : créer un Blob **privé** lié au projet, y déposer `livres/junior.pdf`, `livres/college.pdf`, `livres/etudiant.pdf`, `livres/pro.pdf`, et les versions anglaises `livres/en-junior.pdf`, `livres/en-college.pdf`, `livres/en-etudiant.pdf`, `livres/en-pro.pdf`.
-2. Vercel, Environment Variables : `KKIAPAY_PUBLIC_KEY`, `KKIAPAY_PRIVATE_KEY`, `KKIAPAY_SECRET_KEY`.
-3. Essai : dans un déploiement Preview, ajouter `KKIAPAY_SANDBOX=1` avec les clés de test. Ce mode est ignoré en production.
+2. Vercel, Environment Variables : `FEDAPAY_SECRET_KEY` seule (FedaPay), ou les trois clés Kkiapay `KKIAPAY_PUBLIC_KEY`, `KKIAPAY_PRIVATE_KEY`, `KKIAPAY_SECRET_KEY`. Si les deux sont réglés, FedaPay est utilisé.
+3. Essai : dans un déploiement Preview, ajouter `FEDAPAY_SANDBOX=1` (ou `KKIAPAY_SANDBOX=1`) avec les clés de test. Ce mode est ignoré en production.
 
 Les prix sont à deux endroits : `api/livres.js` et `public/js/commande.js`. Chaque combinaison de livres doit garder un total unique.
 
