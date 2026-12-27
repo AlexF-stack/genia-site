@@ -25,8 +25,8 @@
 "text/html; charset=utf-8"
 ],
 "/agents.html": [
-"4d1f5ef0575832842e37b6216a6b19dd",
-16683,
+"bc0b5b4c78ca85eb8c60348ef5bbd754",
+18660,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -65,13 +65,13 @@
 "text/javascript; charset=utf-8"
 ],
 "/commercants.html": [
-"98f69228082a387ae55354229f830979",
-12686,
+"7e2107d502155a68ca8c7caa1971ee97",
+15034,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
-"76df1c12bb8d63215439350e31b2b91b",
-4266,
+"df71baacd207d55909afcd2b27641f7c",
+5012,
 "text/css; charset=utf-8"
 ],
 "/css/bot.css": [
@@ -90,8 +90,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/univers.css": [
-"4a35ed1cededd49ad81169f443d6b8c5",
-14742,
+"78e64e0e27350e48ca6f4469668d2442",
+14893,
 "text/css; charset=utf-8"
 ],
 "/en/3d/college.glb": [
@@ -270,8 +270,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/js/commande.js": [
-"0b318aacd14c0b49cce66881d245a93c",
-4381,
+"957fab61ede005d72a6786e3c52ccc42",
+4728,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/hum.js": [
@@ -290,13 +290,13 @@
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"51371b91fde4fa023dbb50b4e0863f83",
-19328,
+"5220b84bfc1db2842ab0f80f67b71a76",
+19472,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"6838077c79cbfb88f0b903b170cfd530",
-16505,
+"0e713c052e35e2973f823062619d8826",
+16648,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -327,6 +327,11 @@
 "/extraits/maitrise-l-ia-vente.pdf": [
 "351f159eabe26ee0f5d317291c199587",
 695893,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-visuel.pdf": [
+"9a4738e7f75926c6d5779c9b1ee30506",
+797008,
 "application/pdf"
 ],
 "/fonts/dm-mono.woff2": [
@@ -544,6 +549,31 @@
 23572,
 "image/webp"
 ],
+"/img/c/visuel-1.webp": [
+"42070bd4193206479d98e750829b1904",
+30562,
+"image/webp"
+],
+"/img/c/visuel-2.webp": [
+"84b3921e362340bdc1801f360e0fe204",
+26490,
+"image/webp"
+],
+"/img/c/visuel-3.webp": [
+"efb7f1bbdea77e2b3dd55c7009e4486d",
+28562,
+"image/webp"
+],
+"/img/c/visuel-4.webp": [
+"bf1aacb6ddb968b808a5ca4704157d40",
+25414,
+"image/webp"
+],
+"/img/c/visuel.webp": [
+"2c7188418f279a87ad8ca99fdf4a7c02",
+31984,
+"image/webp"
+],
 "/img/carnet.webp": [
 "c134dcd9c0288e70ccd09104fa10d0fd",
 44688,
@@ -615,18 +645,18 @@
 "image/jpeg"
 ],
 "/index.html": [
-"5b87d65452983303e591006eb618efab",
-15025,
+"569f386b03fc4d03c66e92011650f8af",
+16880,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
-"0526798bac5b5e05c6128763f3fcca63",
-14994,
+"43911b09dd0d484efe973449fdbf5691",
+15635,
 "text/javascript; charset=utf-8"
 ],
 "/js/commande.js": [
-"517e4f9480b81d3110c02cbb8105be41",
-4878,
+"028072c0f54692191e60af326ddc6d62",
+5225,
 "text/javascript; charset=utf-8"
 ],
 "/js/devise.js": [
@@ -655,8 +685,8 @@
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"babaa7939c73e5718206c057585623e0",
-16835,
+"0b5cbddbcc1f0e39c165810ec7fd9801",
+16963,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
