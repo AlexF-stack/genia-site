@@ -1,7 +1,7 @@
 // GenIA assistant, English version. Prepared answers first, server AI when it is switched on.
 {const pg=/pro/.test(document.body.className)?'pro':/etudiants/.test(document.body.className)?'etudiant':/enfants/.test(document.body.className)?'enfants':'';
 const L={junior:{n:'Junior',a:'ages 8 to 11',p:2000,pg:'enfants',x:'junior',d:'Twelve activities to do with an adult: sorting, drawing, training a robot, inventing a story. Half of them need no screen.'},college:{n:'Teens',a:'ages 11 to 18',p:3500,pg:'enfants',x:'teens',d:'Twelve phone missions: understand AI, revise, check information, make a comic or a game.'},etudiant:{n:'Students',a:'college and university',p:5000,pg:'etudiants',x:'students',d:'Fourteen missions and 42 prompts: lectures, exams, sources, dissertation, defence, CV and interview.'},pro:{n:'Business',a:'employees, freelancers and managers',p:10000,pg:'pro',x:'business',d:'Fifteen chapters and 46 prompts: emails, quotes, reminders, messaging, cash flow, team, and a policy template.'}};
-const F=n=>'CFA\u00a0'+n.toLocaleString('en-US')+' (about €'+Math.round(n/655.957)+')',W='https://wa.me/2290159037159?text=',PG={enfants:'kids',etudiants:'students',pro:'business',index:'index'};
+const F=n=>GENIA_PRIX.m(n)+' ('+GENIA_PRIX.a(n)+')',W='https://wa.me/2290159037159?text=',PG={enfants:'kids',etudiants:'students',pro:'business',index:'index'};
 const ici=(p,h)=>(pg&&(p=='enfants'&&pg=='enfants'||p=='etudiants'&&pg=='etudiant'||p=='pro'&&pg=='pro')?'':'../en/'+PG[p]+'.html')+h,ext=k=>'../en/extraits/master-ai-'+L[k].x+'.pdf';
 let cur=pg=='enfants'?'':pg,paye=()=>document.body.classList.contains('paye');try{cur=cur||(!pg&&sessionStorage.getItem('g-u'))||''}catch{}
 const S={};

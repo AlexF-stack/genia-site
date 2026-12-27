@@ -1,7 +1,7 @@
 // Assistant GenIA : demande l'univers, conseille, répond. Réponses préparées d'abord, IA du serveur si elle est activée.
 {const pg=/pro/.test(document.body.className)?'pro':/etudiants/.test(document.body.className)?'etudiant':/enfants/.test(document.body.className)?'enfants':'';
 const L={junior:{n:'Junior',a:'8 à 11 ans',p:2000,pg:'enfants',d:'Douze activités à faire avec un adulte : trier, dessiner, dresser un robot, inventer une histoire. La moitié se fait sans écran.'},college:{n:'Collège et lycée',a:'11 à 18 ans',p:3500,pg:'enfants',d:'Douze missions sur téléphone : comprendre l’IA, réviser, vérifier une information, créer une BD ou un jeu.'},etudiant:{n:'Étudiants',a:'licence, master, BTS',p:5000,pg:'etudiants',d:'Quatorze missions et 42 consignes : cours, partiels, sources, mémoire, soutenance, CV et entretien.'},pro:{n:'Pro et entreprises',a:'salariés, indépendants, dirigeants',p:10000,pg:'pro',d:'Quinze chapitres et 46 consignes : mails, devis, relances, WhatsApp, trésorerie, équipe, et un modèle de charte.'}};
-const F=n=>n.toLocaleString('fr-FR').replace(/\s/g,'\u202f')+'\u00a0F\u00a0CFA (environ '+Math.round(n/655.957)+'\u00a0€)',W='https://wa.me/2290159037159?text=';
+const F=n=>GENIA_PRIX.m(n)+' ('+GENIA_PRIX.a(n)+')',W='https://wa.me/2290159037159?text=';
 const ici=(p,h)=>(pg&&(p=='enfants'&&pg=='enfants'||p=='etudiants'&&pg=='etudiant'||p=='pro'&&pg=='pro')?'':p+'.html')+h;
 let cur=pg=='enfants'?'':pg,paye=()=>document.body.classList.contains('paye');try{cur=cur||(!pg&&sessionStorage.getItem('g-u'))||''}catch{}
 const V=(a,b)=>pg=='pro'||pg=='enfants'?b:a;const S={};// scénarios : [texte, choix]
