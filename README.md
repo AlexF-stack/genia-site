@@ -31,3 +31,6 @@ Titres, descriptions, données structurées, `sitemap.xml` et `robots.txt` sont 
 
 En plus des PDF : `livres/agent.pdf`, `livres/vente.pdf`, `livres/entreprise.html`, `livres/securite.html`.
 Le panier voyage dans `partnerId` (`genia.pro.agent`) et le montant payé doit être égal au prix des produits nommés.
+
+## Cloudflare
+Le site public est servi par Cloudflare : https://www.geniaproject.workers.dev. `cf/worker.js` remplace les fonctions de `api/`, `cf/manifeste.json` liste les fichiers envoyés. Réglages : secrets `FEDAPAY_SECRET_KEY` et `DOSSIER`, variables `MODE=production` et `MODELE`, liaisons `ASSETS`, `AI` et `LIMITE`.

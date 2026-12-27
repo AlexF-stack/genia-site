@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Sitemap: https://geniaproject.vercel.app/sitemap.xml
+Sitemap: https://www.geniaproject.workers.dev/sitemap.xml

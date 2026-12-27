@@ -1,0 +1,672 @@
+{
+"/3d/college.glb": [
+"20ac5686fa15ed9f",
+274584,
+"model/gltf-binary"
+],
+"/3d/etudiant.glb": [
+"9850b4a65e3bc003",
+192816,
+"model/gltf-binary"
+],
+"/3d/junior.glb": [
+"23fe734a2afcf9dd",
+326100,
+"model/gltf-binary"
+],
+"/3d/pro.glb": [
+"6879eaba1f1a14b5",
+167776,
+"model/gltf-binary"
+],
+"/404.html": [
+"619d810a72a4cacd",
+3582,
+"text/html; charset=utf-8"
+],
+"/agents.html": [
+"4d1f5ef057583284",
+16683,
+"text/html; charset=utf-8"
+],
+"/carnet/carnet.css": [
+"b9d3bee2b50aabf7",
+2839,
+"text/css; charset=utf-8"
+],
+"/carnet/carnet.js": [
+"d4841e5b7d355fd2",
+11055,
+"text/javascript; charset=utf-8"
+],
+"/carnet/icone.png": [
+"05783c58f7e0d7aa",
+15554,
+"image/png"
+],
+"/carnet/index.html": [
+"98eeba507846c1b4",
+886,
+"text/html; charset=utf-8"
+],
+"/carnet/manifest.webmanifest": [
+"c7ba30e4b7856ade",
+285,
+"application/manifest+json; charset=utf-8"
+],
+"/carnet/outfit.woff2": [
+"d7e8673139bd7750",
+31492,
+"font/woff2"
+],
+"/carnet/sw.js": [
+"82dcb5e51390cacd",
+1008,
+"text/javascript; charset=utf-8"
+],
+"/commercants.html": [
+"98f69228082a387a",
+12686,
+"text/html; charset=utf-8"
+],
+"/css/agents.css": [
+"76df1c12bb8d6321",
+4266,
+"text/css; charset=utf-8"
+],
+"/css/bot.css": [
+"89ca50d38d44dd17",
+3443,
+"text/css; charset=utf-8"
+],
+"/css/guides.css": [
+"29852a9da3a74aa8",
+1996,
+"text/css; charset=utf-8"
+],
+"/css/hum.css": [
+"992de4fcacac35c6",
+8652,
+"text/css; charset=utf-8"
+],
+"/css/univers.css": [
+"4a35ed1cededd49a",
+14742,
+"text/css; charset=utf-8"
+],
+"/en/3d/college.glb": [
+"47c1b6ca63f0623a",
+252936,
+"model/gltf-binary"
+],
+"/en/3d/etudiant.glb": [
+"78cd5d3fa6c9710b",
+176648,
+"model/gltf-binary"
+],
+"/en/3d/junior.glb": [
+"814081c5cbc462fa",
+308864,
+"model/gltf-binary"
+],
+"/en/3d/pro.glb": [
+"ff24ab78dd7b6d82",
+168856,
+"model/gltf-binary"
+],
+"/en/business.html": [
+"1ddec7bb3881251e",
+15370,
+"text/html; charset=utf-8"
+],
+"/en/extraits/master-ai-business.pdf": [
+"6f3046a0becdc1b5",
+1022793,
+"application/pdf"
+],
+"/en/extraits/master-ai-junior.pdf": [
+"cfe35474d033e0e2",
+1454987,
+"application/pdf"
+],
+"/en/extraits/master-ai-students.pdf": [
+"6e86a73849ab7080",
+771387,
+"application/pdf"
+],
+"/en/extraits/master-ai-teens.pdf": [
+"13282a5918e3cdc7",
+1803338,
+"application/pdf"
+],
+"/en/img/c/college-1.webp": [
+"3a953043f7c8ea1e",
+21554,
+"image/webp"
+],
+"/en/img/c/college-2.webp": [
+"f9740a2fe2ed3245",
+26308,
+"image/webp"
+],
+"/en/img/c/college-3.webp": [
+"2fdd76919e6a7fd0",
+25302,
+"image/webp"
+],
+"/en/img/c/college-4.webp": [
+"697854b8380c6a4e",
+28324,
+"image/webp"
+],
+"/en/img/c/college.webp": [
+"2fc470e7a58ce1d9",
+29092,
+"image/webp"
+],
+"/en/img/c/etudiant-1.webp": [
+"d3701d4d1e857c31",
+24912,
+"image/webp"
+],
+"/en/img/c/etudiant-2.webp": [
+"0212e33f95cabc8e",
+34272,
+"image/webp"
+],
+"/en/img/c/etudiant-3.webp": [
+"41907cf92ffb6b70",
+28492,
+"image/webp"
+],
+"/en/img/c/etudiant-4.webp": [
+"285fe9b8222552d5",
+21914,
+"image/webp"
+],
+"/en/img/c/etudiant.webp": [
+"51deb0a347f44498",
+31446,
+"image/webp"
+],
+"/en/img/c/junior-1.webp": [
+"4c09851a392c1596",
+27566,
+"image/webp"
+],
+"/en/img/c/junior-2.webp": [
+"697309445eb31cc8",
+24860,
+"image/webp"
+],
+"/en/img/c/junior-3.webp": [
+"ff62f71550b1edd7",
+22280,
+"image/webp"
+],
+"/en/img/c/junior-4.webp": [
+"89e016bb5073cb13",
+26018,
+"image/webp"
+],
+"/en/img/c/junior.webp": [
+"bfeeb3d5f2601f99",
+29792,
+"image/webp"
+],
+"/en/img/c/pro-1.webp": [
+"2b428598ee92eff0",
+27034,
+"image/webp"
+],
+"/en/img/c/pro-2.webp": [
+"9a3fef2444c65980",
+30986,
+"image/webp"
+],
+"/en/img/c/pro-3.webp": [
+"1be73b0eeae792bb",
+31654,
+"image/webp"
+],
+"/en/img/c/pro-4.webp": [
+"850c2b67d4c9e95a",
+30312,
+"image/webp"
+],
+"/en/img/c/pro.webp": [
+"951fcca5e191c7be",
+21352,
+"image/webp"
+],
+"/en/img/partage-business.jpg": [
+"004c9637bd09a8ba",
+101067,
+"image/jpeg"
+],
+"/en/img/partage-cahiers.jpg": [
+"dd4e36b1b913efb8",
+94580,
+"image/jpeg"
+],
+"/en/img/partage-kids.jpg": [
+"f414e7ff4c5a5bf8",
+108946,
+"image/jpeg"
+],
+"/en/img/partage-students.jpg": [
+"0b41b2bd0d081e9b",
+115713,
+"image/jpeg"
+],
+"/en/index.html": [
+"37355d3ac8ce99fa",
+13491,
+"text/html; charset=utf-8"
+],
+"/en/js/bot.js": [
+"68765f4dc66cd7fc",
+12807,
+"text/javascript; charset=utf-8"
+],
+"/en/js/commande.js": [
+"0b318aacd14c0b49",
+4381,
+"text/javascript; charset=utf-8"
+],
+"/en/js/hum.js": [
+"2682dc8b34b3f204",
+4626,
+"text/javascript; charset=utf-8"
+],
+"/en/kids.html": [
+"d910b175a951d3fa",
+18309,
+"text/html; charset=utf-8"
+],
+"/en/students.html": [
+"88ab2ca3f52a0c35",
+15789,
+"text/html; charset=utf-8"
+],
+"/enfants.html": [
+"51371b91fde4fa02",
+19328,
+"text/html; charset=utf-8"
+],
+"/etudiants.html": [
+"6838077c79cbfb88",
+16505,
+"text/html; charset=utf-8"
+],
+"/extraits/maitrise-l-ia-agent.pdf": [
+"30c4643d94be7b2c",
+800108,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-college.pdf": [
+"0bfce5db7d49b4ff",
+1834478,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-etudiant.pdf": [
+"10c84e0822f621a5",
+793204,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-junior.pdf": [
+"c808e44b7bcf76fd",
+1483003,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-pro.pdf": [
+"7097928d1c9accbd",
+1059108,
+"application/pdf"
+],
+"/extraits/maitrise-l-ia-vente.pdf": [
+"351f159eabe26ee0",
+695893,
+"application/pdf"
+],
+"/fonts/dm-mono.woff2": [
+"418a835e888bf06d",
+14304,
+"font/woff2"
+],
+"/fonts/outfit.woff2": [
+"d7e8673139bd7750",
+31492,
+"font/woff2"
+],
+"/guide-calculer-marge-boutique-en-ligne.html": [
+"e3e2b5a0777ecd00",
+9295,
+"text/html; charset=utf-8"
+],
+"/guide-creer-agent-ia-sans-coder.html": [
+"fe16c1ce363aab88",
+9197,
+"text/html; charset=utf-8"
+],
+"/guide-fausse-capture-mobile-money.html": [
+"16172f9f6b6618f9",
+9727,
+"text/html; charset=utf-8"
+],
+"/guide-message-absence-whatsapp-business.html": [
+"8398f92886127d0e",
+10196,
+"text/html; charset=utf-8"
+],
+"/guide-reviser-examen-avec-ia-sans-tricher.html": [
+"324d66f4a4daf440",
+9352,
+"text/html; charset=utf-8"
+],
+"/guide-voix-clonee-arnaque-reflexes.html": [
+"8823ef39093c4a68",
+8800,
+"text/html; charset=utf-8"
+],
+"/guides.html": [
+"67de63315c6b8068",
+7234,
+"text/html; charset=utf-8"
+],
+"/img/alex-c.webp": [
+"3cd8c4c57fa7b504",
+37360,
+"image/webp"
+],
+"/img/alex.webp": [
+"29f2859c70a5ea0d",
+15486,
+"image/webp"
+],
+"/img/c/agent-1.webp": [
+"52e7b898eb1b3e45",
+23112,
+"image/webp"
+],
+"/img/c/agent-2.webp": [
+"dd4dadec48162554",
+34388,
+"image/webp"
+],
+"/img/c/agent-3.webp": [
+"2469c4f461b8e71b",
+25016,
+"image/webp"
+],
+"/img/c/agent-4.webp": [
+"91c6bba5bb333b52",
+33954,
+"image/webp"
+],
+"/img/c/agent.webp": [
+"f95c42fe2c2817fc",
+25736,
+"image/webp"
+],
+"/img/c/college-1.webp": [
+"e959d8e3c14579c9",
+21270,
+"image/webp"
+],
+"/img/c/college-2.webp": [
+"29d9ac45da6f2802",
+26458,
+"image/webp"
+],
+"/img/c/college-3.webp": [
+"d128511263283b05",
+25576,
+"image/webp"
+],
+"/img/c/college-4.webp": [
+"3817c143a67f6633",
+32772,
+"image/webp"
+],
+"/img/c/college.webp": [
+"a4fd3789db84ec59",
+31178,
+"image/webp"
+],
+"/img/c/entreprise.webp": [
+"a7a67c94d5aa3f24",
+29814,
+"image/webp"
+],
+"/img/c/etudiant-1.webp": [
+"59aa6fce989137e5",
+27060,
+"image/webp"
+],
+"/img/c/etudiant-2.webp": [
+"0a27aa81ccd3fdf7",
+38222,
+"image/webp"
+],
+"/img/c/etudiant-3.webp": [
+"31b8ea5cacfc8915",
+28822,
+"image/webp"
+],
+"/img/c/etudiant-4.webp": [
+"609a2c63df1167fe",
+22340,
+"image/webp"
+],
+"/img/c/etudiant.webp": [
+"f3e8a3b31f07bb32",
+33170,
+"image/webp"
+],
+"/img/c/junior-1.webp": [
+"315f732ce74ff2bc",
+27342,
+"image/webp"
+],
+"/img/c/junior-2.webp": [
+"37a7024c29569189",
+25850,
+"image/webp"
+],
+"/img/c/junior-3.webp": [
+"12862e041d5d5d99",
+23374,
+"image/webp"
+],
+"/img/c/junior-4.webp": [
+"6a7122ea92f7293b",
+26932,
+"image/webp"
+],
+"/img/c/junior.webp": [
+"df2bf5207a3c3161",
+30862,
+"image/webp"
+],
+"/img/c/pro-1.webp": [
+"56225bdfa3bf39c0",
+22006,
+"image/webp"
+],
+"/img/c/pro-2.webp": [
+"366b2ad5be4e29c6",
+32874,
+"image/webp"
+],
+"/img/c/pro-3.webp": [
+"abcae9fcb0955c10",
+31986,
+"image/webp"
+],
+"/img/c/pro-4.webp": [
+"d12604949ddf559b",
+31988,
+"image/webp"
+],
+"/img/c/pro.webp": [
+"b6a96a7869f092db",
+22920,
+"image/webp"
+],
+"/img/c/securite.webp": [
+"3303f7a76235ca57",
+35172,
+"image/webp"
+],
+"/img/c/vente-1.webp": [
+"d151d03de8f8ab91",
+25884,
+"image/webp"
+],
+"/img/c/vente-2.webp": [
+"c7e71444416c9ccc",
+31726,
+"image/webp"
+],
+"/img/c/vente-3.webp": [
+"4aff7399518f8864",
+31964,
+"image/webp"
+],
+"/img/c/vente-4.webp": [
+"c1bcc6ae307ecd66",
+21538,
+"image/webp"
+],
+"/img/c/vente.webp": [
+"fb5c76d36615d2fa",
+23572,
+"image/webp"
+],
+"/img/carnet.webp": [
+"c134dcd9c0288e70",
+44688,
+"image/webp"
+],
+"/img/h-eleve.webp": [
+"52055db90882deae",
+122470,
+"image/webp"
+],
+"/img/h-enfant.webp": [
+"8a7b2094e9101dd7",
+96232,
+"image/webp"
+],
+"/img/h-etudiant.webp": [
+"78b4bdef9ec28f57",
+85774,
+"image/webp"
+],
+"/img/h-pro.webp": [
+"2bce201d31981d44",
+57156,
+"image/webp"
+],
+"/img/logo.svg": [
+"7e065853c4a1a05b",
+22198,
+"image/svg+xml; charset=utf-8"
+],
+"/img/o/barres.webp": [
+"91bf6ef1e2b10732",
+23414,
+"image/webp"
+],
+"/img/o/loupe.webp": [
+"67d326bfbfbb7240",
+15950,
+"image/webp"
+],
+"/img/o/robot.webp": [
+"d632337720d19e96",
+23674,
+"image/webp"
+],
+"/img/o/toque.webp": [
+"6bb45937d053b587",
+14532,
+"image/webp"
+],
+"/img/partage-cahiers.jpg": [
+"d64d84048d8df5f3",
+95086,
+"image/jpeg"
+],
+"/img/partage-enfants.jpg": [
+"208e54e4922491bd",
+102631,
+"image/jpeg"
+],
+"/img/partage-etudiants.jpg": [
+"fc87ed1bd6786c7c",
+110103,
+"image/jpeg"
+],
+"/img/partage-pro.jpg": [
+"e3cbc3a6b5886bfb",
+97092,
+"image/jpeg"
+],
+"/index.html": [
+"5b87d65452983303",
+15025,
+"text/html; charset=utf-8"
+],
+"/js/bot.js": [
+"d525f6dc396400b1",
+14580,
+"text/javascript; charset=utf-8"
+],
+"/js/commande.js": [
+"517e4f9480b81d31",
+4878,
+"text/javascript; charset=utf-8"
+],
+"/js/devise.js": [
+"6ce5f4a675b0fc80",
+2549,
+"text/javascript; charset=utf-8"
+],
+"/js/hum.js": [
+"88f3386cbba06cc4",
+4633,
+"text/javascript; charset=utf-8"
+],
+"/js/scene.js": [
+"a7d57b0108b4283a",
+666267,
+"text/javascript; charset=utf-8"
+],
+"/js/univers.js": [
+"af76bf59cbb0b143",
+2616,
+"text/javascript; charset=utf-8"
+],
+"/mentions.html": [
+"224325a25d991b6f",
+5849,
+"text/html; charset=utf-8"
+],
+"/pro.html": [
+"babaa7939c73e571",
+16835,
+"text/html; charset=utf-8"
+],
+"/robots.txt": [
+"85170ee015d3fa7e",
+97,
+"text/plain; charset=utf-8"
+],
+"/sitemap.xml": [
+"e67a49d7707938ab",
+2009,
+"application/xml; charset=utf-8"
+]
+}
