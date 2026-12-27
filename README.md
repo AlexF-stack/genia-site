@@ -29,5 +29,5 @@ Titres, descriptions, données structurées, `sitemap.xml` et `robots.txt` sont 
 
 ## Fichiers à déposer dans le Blob privé
 
-En plus des PDF : `livres/agent.pdf`, `livres/entreprise.html`, `livres/securite.html`.
+En plus des PDF : `livres/agent.pdf`, `livres/vente.pdf`, `livres/entreprise.html`, `livres/securite.html`.
 Le panier voyage dans `partnerId` (`genia.pro.agent`) et le montant payé doit être égal au prix des produits nommés.

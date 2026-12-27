@@ -3,10 +3,10 @@ import { get } from '@vercel/blob';
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
 const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
-export const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, entreprise: 50000, securite: 50000 };
+export const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, vente: 7500, entreprise: 50000, securite: 50000 };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
 // Produits à part : nom du fichier livré. Les ateliers sont des pages interactives, pas des PDF.
-const AUTRES = { agent: 'Cree ton agent IA.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
+const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
 
 // Le panier voyage avec le paiement : partnerId = 'genia.pro.agent'. Kkiapay le renvoie à la vérification.
 // Le client peut modifier ce texte dans son navigateur : on n'accepte donc que si le montant payé
