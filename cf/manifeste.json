@@ -1,12 +1,17 @@
 {
 "/404.html": [
-"17311ca339baa80578dcfa10e7ef8f70",
-3715,
+"e9e94933ec0001a7b955128deffff2dc",
+4031,
 "text/html; charset=utf-8"
 ],
 "/agents.html": [
-"ea362d74fb6ac3af1eaac014d18dcb3d",
-18983,
+"a34ac3318b175b81d1b1a41a36a55421",
+19308,
+"text/html; charset=utf-8"
+],
+"/boutique.html": [
+"1909b74869b30e282ea1cccbc8ab1735",
+21145,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -45,8 +50,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/commercants.html": [
-"bb124b55a907b4d642319811c98cc76a",
-17346,
+"1e37b4f430ceecaed57f78ef39f71aa8",
+17663,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -57,6 +62,11 @@
 "/css/bot.css": [
 "c0429b99c35d7ef72786f1a6b7cf8f56",
 5001,
+"text/css; charset=utf-8"
+],
+"/css/boutique.css": [
+"18572699df271f7b714503c4f752d8ff",
+3562,
 "text/css; charset=utf-8"
 ],
 "/css/guides.css": [
@@ -70,8 +80,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
-"79f845243044a20fa31a3e132eafc2de",
-6894,
+"b450e03a07e8c6d6666eb6953d1f51ef",
+7952,
 "text/css; charset=utf-8"
 ],
 "/css/univers.css": [
@@ -80,8 +90,8 @@
 "text/css; charset=utf-8"
 ],
 "/en/business.html": [
-"df879b7b5faca394ac851c9907e869b4",
-15137,
+"82148e824b5d74ce2cd00996b4b2f6bd",
+15390,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
@@ -225,8 +235,8 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"74c5f7591a9c7a6e8cfe6e4652b7c58b",
-14098,
+"a023e8dff78ce94882a64975266e13cd",
+14351,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
@@ -245,23 +255,23 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"8a7d4f3280160325b446d4118e7a11d5",
-18126,
+"acb6a1d9c281c658c331f53fd623b1fc",
+18379,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"c005363661a992534e2ff57f727f784a",
-15543,
+"f5cafefebae2db76eb1e8999f3af5697",
+15796,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"0f4a470d661108d2232823cddafd37a6",
-19275,
+"70407d8a79c30166d483da7e524a2263",
+19592,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"690e390395e14986f88a53d1f06a366f",
-16397,
+"80dabb7128e8957bf405d5cf5167ae7b",
+16714,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -310,38 +320,38 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"6b1e2f779d7d5ac38c10e55e17c05080",
-9438,
+"2cd198d9941252aff80947d7cb8e940b",
+9753,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"118863eb83ded2001129d583f0940312",
-9340,
+"0fbd6cf47c302d62245550a8c88d42e8",
+9655,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"10361275c11e34976974e49fe35cde16",
-9870,
+"061b89c87e2fbc06f98b336805005cd2",
+10185,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"0795451e10a3a96a99ed80caafd7091d",
-10339,
+"68f514721f2a812627db8cfa1cf7e2da",
+10654,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"f1797e96b7fba47fd9e3cb621cae1ecb",
-9495,
+"3f4c3f320c73b79a25acb18e2c196cbe",
+9810,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"26f5affeea399bc45468b7d46e83b8b3",
-8943,
+"f7ee9adbfb5c60771dd28fea5d1d4d40",
+9258,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"0604fb575ed2c19e9bfa0ae13a74d87c",
-7366,
+"633a2dd308fca6e24f2936530f3851d4",
+7681,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -730,13 +740,18 @@
 "image/webp"
 ],
 "/index.html": [
-"63c724847359cccf04949b019b9fbcad",
-18638,
+"f8fa69d92b5d214b4b982664feda606f",
+18963,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
 "d5ce11bbca5daf07d9514d35fe359e6d",
 16445,
+"text/javascript; charset=utf-8"
+],
+"/js/boutique.js": [
+"153c1199f5fe86831fdf9f94edaa5d87",
+919,
 "text/javascript; charset=utf-8"
 ],
 "/js/commande.js": [
@@ -755,13 +770,13 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"c7d74cbf2cb18528fb766ff73cbf812a",
-6275,
+"2d846c64c5956de8dfcc1065439fc916",
+6590,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"9d3a2a2769deef517f03cf744b42a1c5",
-16764,
+"16f44fd5cf2b9c785cbc48f3eba09ad7",
+17081,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
