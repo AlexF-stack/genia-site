@@ -4,7 +4,9 @@ const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 1
 const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
 const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', visuel: 'Arrete le pouce.pdf', affiches: 'Bonus - Vingt affiches pretes a creer.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
-const PAGES = ['', 'index', 'enfants', 'etudiants', 'pro', 'agents', 'commercants', 'en/index', 'en/', 'en/kids', 'en/students', 'en/business'];
+// E-books déjà traduits, par langue. Les autres sont livrés en anglais aux visiteurs de cette langue.
+const TRADUITS = { de: { pro: 'KI im Beruf' } };
+const PAGES = ['de/index', 'de/', 'de', 'de/kids', 'de/students', 'de/business', 'en', '', 'index', 'enfants', 'etudiants', 'pro', 'agents', 'commercants', 'en/index', 'en/', 'en/kids', 'en/students', 'en/business'];
 const FAITS = `Tu es l'assistant du site GenIA, qui vend sept e-books PDF et deux ateliers interactifs, en français et en anglais, pour apprendre à utiliser l'intelligence artificielle.
 Faits, les seuls que tu peux affirmer sur GenIA :
 - Junior, 8 à 11 ans, 2 000 F CFA (environ 3 € ou 3 $) : 12 activités avec un adulte, moitié sans écran.
@@ -86,7 +88,7 @@ let present = null;
 const stock = async (e) => (present ??= e.DOSSIER ? (await fichier(e, 'junior.pdf')).ok : false);
 
 async function livres(req, e) {
-  const q = new URL(req.url).searchParams, ref = q.get('ref'), id = q.get('livre'), en = q.get('langue') === 'en';
+  const q = new URL(req.url).searchParams, ref = q.get('ref'), id = q.get('livre'), lg = q.get('langue'), tr = Object.hasOwn(TRADUITS, lg) && Object.hasOwn(TRADUITS[lg], id) ? TRADUITS[lg][id] : '', en = !tr && (lg === 'en' || Object.hasOwn(TRADUITS, lg));
   const fe = !!feda(e).cle, kk = kkia(e), pret = (fe || kk) && await stock(e);
   if (!ref) return json(!pret ? { pret: false } : fe ? { pret, mode: 'fedapay' } : { pret, cle: e.KKIAPAY_PUBLIC_KEY, test: test(e.KKIAPAY_SANDBOX, e) });
   if (!pret) return json({ erreur: 'attente' }, 503);
@@ -100,9 +102,9 @@ async function livres(req, e) {
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
   const court = ref.split('-')[0].slice(0, 20), page = AUTRES[id]?.endsWith('.html');
   // Les pages sont rangées en .txt : Cloudflare redirige les adresses en .html.
-  const r = await fichier(e, page ? id + '.txt' : (en && !AUTRES[id] ? 'en-' : '') + id + '.pdf');
+  const r = await fichier(e, page ? id + '.txt' : (AUTRES[id] ? '' : tr ? lg + '-' : en ? 'en-' : '') + id + '.pdf');
   if (!r.ok) { console.error('fichier absent : ' + id); return json({ erreur: 'service' }, 502); }
-  const nom = (AUTRES[id] || (en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id]) + '.pdf').replace(/\.(\w+)$/, ` - ${court}.$1`);
+  const nom = (AUTRES[id] || (tr || (en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id])) + '.pdf').replace(/\.(\w+)$/, ` - ${court}.$1`);
   const h = { 'cache-control': 'no-store', 'content-type': page ? 'text/html; charset=utf-8' : 'application/pdf', 'content-disposition': `attachment; filename="${nom}"` };
   return new Response(page ? (await r.text()).replace('<!--REF-->', ', référence ' + court) : r.body, { headers: h });
 }
