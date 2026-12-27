@@ -1,11 +1,11 @@
 // Site GenIA sur Cloudflare : pages statiques, paiement, livraison des fichiers et assistant.
 // Produit par fusion de api/*.js. Réglages secrets : FEDAPAY_SECRET_KEY, ou KKIAPAY_PUBLIC_KEY, KKIAPAY_PRIVATE_KEY et KKIAPAY_SECRET_KEY.
-const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, vente: 7500, entreprise: 50000, securite: 50000 };
+const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, vente: 7500, visuel: 7500, entreprise: 50000, securite: 50000 };
 const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
-const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
+const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', visuel: 'Arrete le pouce.pdf', affiches: 'Bonus - Vingt affiches pretes a creer.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
 const PAGES = ['', 'index', 'enfants', 'etudiants', 'pro', 'agents', 'commercants', 'en/index', 'en/', 'en/kids', 'en/students', 'en/business'];
-const FAITS = `Tu es l'assistant du site GenIA, qui vend six e-books PDF et deux ateliers interactifs, en français et en anglais, pour apprendre à utiliser l'intelligence artificielle.
+const FAITS = `Tu es l'assistant du site GenIA, qui vend sept e-books PDF et deux ateliers interactifs, en français et en anglais, pour apprendre à utiliser l'intelligence artificielle.
 Faits, les seuls que tu peux affirmer sur GenIA :
 - Junior, 8 à 11 ans, 2 000 F CFA (environ 3 € ou 3 $) : 12 activités avec un adulte, moitié sans écran.
 - Collège et lycée, 11 à 18 ans, 3 500 F CFA (environ 5 € ou 6 $) : 12 missions, révision, vérification, création.
@@ -14,6 +14,8 @@ Faits, les seuls que tu peux affirmer sur GenIA :
 - Le paiement est débité en francs CFA.
 - Crée ton agent IA, 10 000 F CFA : e-book de 40 pages, 14 missions, en français seulement.
 - Ne perds plus un client, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 41 pages pour les commerçants en ligne, WhatsApp, Facebook, relances, stock, coupures de connexion, avec un carnet de vente gratuit qui marche hors connexion. En français seulement.
+- Arrête le pouce, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 31 pages, 15 missions pour créer des affiches, des couvertures et de courtes vidéos avec l'IA, sans savoir dessiner. En français seulement.
+- Bonus : deux produits ou plus dans la même commande donnent droit au livret « Vingt affiches prêtes à créer », en français. C'est la seule offre.
 - Atelier « Crée ton entreprise d'agents », 50 000 F CFA (environ 76 € ou 82 $) : page interactive à télécharger, 7 étapes, en français seulement.
 - Atelier « Protège ton entreprise », 50 000 F CFA : page interactive à télécharger, 7 étapes, sécurité et arnaques, en français seulement.
 - Achat et téléchargement sur la page, section « achat ». Un extrait gratuit existe pour chaque e-book.
@@ -93,6 +95,7 @@ async function livres(req, e) {
   try { l = /^f\d+-/.test(ref) ? await verifierFeda(ref, e) : kk ? await verifierKkia(ref, e) : []; }
   catch (x) { console.error(x); return json({ erreur: 'service' }, 502); }
   if (!l.length) return json({ erreur: 'introuvable' }, 404);
+  if (l.length > 1) l = [...l, 'affiches']; // livret offert à partir de deux produits
   if (!id) return json({ livres: l });
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
   const court = ref.split('-')[0].slice(0, 20), page = AUTRES[id]?.endsWith('.html');

@@ -3,7 +3,7 @@
 // (Groq, Gemini...) avec ASSISTANT_URL et ASSISTANT_CLE. Le plafond de dépense se règle chez le fournisseur.
 import { generateText } from 'ai';
 
-const FAITS = `Tu es l'assistant du site GenIA, qui vend six e-books PDF et deux ateliers interactifs, en français et en anglais, pour apprendre à utiliser l'intelligence artificielle.
+const FAITS = `Tu es l'assistant du site GenIA, qui vend sept e-books PDF et deux ateliers interactifs, en français et en anglais, pour apprendre à utiliser l'intelligence artificielle.
 Faits, les seuls que tu peux affirmer sur GenIA :
 - Junior, 8 à 11 ans, 2 000 F CFA (environ 3 € ou 3 $) : 12 activités avec un adulte, moitié sans écran.
 - Collège et lycée, 11 à 18 ans, 3 500 F CFA (environ 5 € ou 6 $) : 12 missions, révision, vérification, création.
@@ -12,6 +12,8 @@ Faits, les seuls que tu peux affirmer sur GenIA :
 - Le paiement est débité en francs CFA.
 - Crée ton agent IA, 10 000 F CFA : e-book de 40 pages, 14 missions, en français seulement.
 - Ne perds plus un client, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 41 pages pour les commerçants en ligne, WhatsApp, Facebook, relances, stock, coupures de connexion, avec un carnet de vente gratuit qui marche hors connexion. En français seulement.
+- Arrête le pouce, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 31 pages, 15 missions pour créer des affiches, des couvertures et de courtes vidéos avec l'IA, sans savoir dessiner. En français seulement.
+- Bonus : deux produits ou plus dans la même commande donnent droit au livret « Vingt affiches prêtes à créer », en français. C'est la seule offre.
 - Atelier « Crée ton entreprise d'agents », 50 000 F CFA (environ 76 € ou 82 $) : page interactive à télécharger, 7 étapes, en français seulement.
 - Atelier « Protège ton entreprise », 50 000 F CFA : page interactive à télécharger, 7 étapes, sécurité et arnaques, en français seulement.
 - Achat et téléchargement sur la page, section « achat ». Un extrait gratuit existe pour chaque e-book.
