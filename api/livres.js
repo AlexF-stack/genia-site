@@ -3,17 +3,27 @@ import { get } from '@vercel/blob';
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
 const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
-export const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000 };
+export const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, entreprise: 50000, securite: 50000 };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
+// Produits à part : nom du fichier livré. Les ateliers sont des pages interactives, pas des PDF.
+const AUTRES = { agent: 'Cree ton agent IA.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
 
-// Chaque panier a un total unique : le montant payé suffit à savoir quels livres sont dus.
-export function livresPour(montant) {
-  const ids = Object.keys(PRIX);
+// Le panier voyage avec le paiement : partnerId = 'genia.pro.agent'. Kkiapay le renvoie à la vérification.
+// Le client peut modifier ce texte dans son navigateur : on n'accepte donc que si le montant payé
+// est exactement le prix des produits nommés.
+export function livresPour(montant, partenaire = '') {
+  if (partenaire.startsWith('genia.')) {
+    const l = [...new Set(partenaire.split('.').slice(1))];
+    const bon = l.length && l.every((i) => Object.hasOwn(PRIX, i)) && l.reduce((s, i) => s + PRIX[i], 0) === montant;
+    return bon ? l : [];
+  }
+  // Sans panier : on livre seulement si un seul panier possible correspond au montant.
+  const ids = Object.keys(PRIX), t = [];
   for (let m = 1; m < 1 << ids.length; m++) {
     const l = ids.filter((_, i) => m & (1 << i));
-    if (l.reduce((s, i) => s + PRIX[i], 0) === montant) return l;
+    if (l.reduce((s, i) => s + PRIX[i], 0) === montant) t.push(l);
   }
-  return [];
+  return t.length === 1 ? t[0] : [];
 }
 
 const conf = () => {
@@ -39,8 +49,9 @@ export async function verifier(ref, c = conf(), f = fetch) {
   const d = t.performed_at || t.performedAt;
   // Un ancien paiement (inscription à l'atelier) ne donne pas droit à un livre.
   if (!d || !(Date.parse(d) >= c.debut)) return [];
-  if (t.partnerId && t.partnerId !== 'genia-livres') return [];
-  return livresPour(Number(t.amount));
+  const pa = String(t.partnerId || '');
+  if (pa && !pa.startsWith('genia.')) return [];
+  return livresPour(Number(t.amount), pa);
 }
 
 export async function marquer(octets, ref) {
@@ -63,10 +74,17 @@ export async function GET(req) {
   if (!id) return json({ livres: l });
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
   try {
-    const b = await get(`livres/${en ? 'en-' : ''}${id}.pdf`, { access: 'private' });
+    if (AUTRES[id]?.endsWith('.html')) {
+      const b = await get(`livres/${id}.html`, { access: 'private' });
+      if (!b?.stream) throw new Error('fichier absent : ' + id);
+      const page = (await new Response(b.stream).text()).replace('<!--REF-->', ', référence ' + ref);
+      return new Response(page, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store',
+        'content-disposition': `attachment; filename="${AUTRES[id]}"` } });
+    }
+    const b = await get(`livres/${en && !AUTRES[id] ? 'en-' : ''}${id}.pdf`, { access: 'private' });
     if (!b?.stream) throw new Error('fichier absent : ' + id);
     const pdf = await marquer(await new Response(b.stream).arrayBuffer(), ref);
     return new Response(pdf, { headers: { 'content-type': 'application/pdf', 'cache-control': 'no-store',
-      'content-disposition': `attachment; filename="${en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id]}.pdf"` } });
+      'content-disposition': `attachment; filename="${AUTRES[id] ? AUTRES[id].slice(0, -4) : en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id]}.pdf"` } });
   } catch (e) { console.error(e); return json({ erreur: 'service' }, 502); }
 }

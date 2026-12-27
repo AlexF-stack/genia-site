@@ -26,3 +26,8 @@ Les pages anglaises sont dans `public/en/`, produites par `en.py` à partir de `
 
 ## Référencement
 Titres, descriptions, données structurées, `sitemap.xml` et `robots.txt` sont générés par `pages.py`. Après la mise en ligne, déclarer le site dans Google Search Console et envoyer le sitemap.
+
+## Fichiers à déposer dans le Blob privé
+
+En plus des PDF : `livres/agent.pdf`, `livres/entreprise.html`, `livres/securite.html`.
+Le panier voyage dans `partnerId` (`genia.pro.agent`) et le montant payé doit être égal au prix des produits nommés.
