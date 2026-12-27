@@ -1,7 +1,7 @@
 // Relie le défilement de la page à la scène 3D.
 const calme=matchMedia('(prefers-reduced-motion:reduce)').matches||navigator.connection?.saveData,cv=document.getElementById('cv'),M=document.getElementById('monde');
 if(!calme)try{
- const {lancer}=await import('./scene.js');const s=await lancer(cv,{ids:cv.dataset.ids.split(','),nuit:'nuit' in cv.dataset});const NB=cv.dataset.ids.split(',').length;
+ const {lancer}=await import('./scene.js');const s=await lancer(cv,{ids:cv.dataset.ids.split(','),nuit:'nuit' in cv.dataset,cote:'cote' in cv.dataset});const NB=cv.dataset.ids.split(',').length;
  const hero=M.querySelector('.hero'),N=[...M.querySelectorAll('.niv')],fin=M.querySelector('.fin'),rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
  // garder la position de lecture quand la mise en page 3D s'installe
  const anc=location.hash&&document.querySelector(location.hash);document.documentElement.classList.add('v3');
