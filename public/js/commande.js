@@ -4,6 +4,7 @@ const vous=/pro|enfants/.test(document.body.className),V=(a,b)=>vous?a:b,er=$('#
 const calc=()=>{L=cs.filter(c=>c.checked).map(c=>c.value);T=L.reduce((a,i)=>a+PR[i][0],0);$('#tot').textContent=F(T);$('#det').textContent=L.length?L.map(i=>PR[i][1]).join(', ')+'. '+(PX.d=='xof'?'':'Débité en francs CFA : '+PX.xof(T)+'.'):V('Cochez un ou plusieurs e-books.','Coche un ou plusieurs e-books.');if(L.length)er.textContent='';if(bo){const k=L.length>1;bo.classList.toggle('ok',k);const x=k?'Bonus ajouté : le livret « Vingt affiches prêtes à créer ».':bt;if(bo.textContent!=x)bo.textContent=x}if(S)env.textContent=T?'Payer '+F(T)+' et télécharger':'Payer et télécharger'};
 cs.forEach(c=>c.addEventListener('change',calc));document.addEventListener('devise',calc);calc();
 document.querySelectorAll('[data-add]').forEach(a=>a.addEventListener('click',()=>{cs.find(c=>c.value==a.dataset.add).checked=true;calc()}));
+document.querySelectorAll('[data-lot]').forEach(a=>a.addEventListener('click',()=>{const v=a.dataset.lot.split(',');cs.forEach(c=>c.checked=v.includes(c.value));calc()}));
 const wa=t=>{const a=document.createElement('a');a.href='https://wa.me/2290159037159?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';a.click()};
 const garde=r=>{try{localStorage.setItem('genia-ref',r)}catch{}};
 // Contrôle de la référence, puis liens de téléchargement
