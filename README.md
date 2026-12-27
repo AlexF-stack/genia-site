@@ -1,41 +1,14 @@
-# GenIA
+# GenIA, les e-books « Maîtrise l'IA »
 
-Projet Next.js 16 pret pour Vercel, avec une landing premium et un parcours d'inscription utilisable tout de suite.
+Site statique dans `public/`, livraison des PDF dans `api/livres.js`.
 
-## Stack
+## Vente automatique
+Sans ces réglages, le bouton d'achat ouvre WhatsApp.
 
-- Next.js 16 App Router
-- TypeScript
-- Tailwind CSS v4
-- Framer Motion
-- Lucide React
+1. Vercel, Storage : créer un Blob **privé** lié au projet, y déposer `livres/junior.pdf`, `livres/college.pdf`, `livres/etudiant.pdf`, `livres/pro.pdf`.
+2. Vercel, Environment Variables : `KKIAPAY_PUBLIC_KEY`, `KKIAPAY_PRIVATE_KEY`, `KKIAPAY_SECRET_KEY`.
+3. Essai : dans un déploiement Preview, ajouter `KKIAPAY_SANDBOX=1` avec les clés de test. Ce mode est ignoré en production.
 
-## Lancer en local
+Les prix sont à deux endroits : `api/livres.js` et `public/js/commande.js`. Chaque combinaison de livres doit garder un total unique.
 
-```bash
-npm install
-npm run dev
-```
-
-## Variables d'environnement optionnelles
-
-Creer un fichier `.env.local` si vous voulez brancher un vrai canal serveur:
-
-```bash
-GENIA_WHATSAPP_NUMBER=2290159037159
-GENIA_REGISTRATION_WEBHOOK_URL=https://votre-endpoint.com/inscriptions
-```
-
-## Comportement du formulaire
-
-- si `GENIA_REGISTRATION_WEBHOOK_URL` est defini, `/api/register` transfere la demande au webhook
-- sinon, l'API retourne un lien WhatsApp pre-rempli
-
-## Deploiement sur Vercel
-
-1. pousser le projet sur GitHub
-2. importer le repo dans Vercel
-3. ajouter les variables d'environnement si necessaire
-4. lancer le deploy
-
-Le projet est configure comme une app Next.js standard, donc `vercel.json` n'est pas necessaire.
+**Ce dépôt est public : ne jamais y mettre les PDF complets ni les clés.**
