@@ -1,12 +1,12 @@
 {
 "/404.html": [
-"3d004e4d868a8fe3aff79a1121ef0def",
-3627,
+"baca4be1ee5ce4c19d87639d4f498356",
+3715,
 "text/html; charset=utf-8"
 ],
 "/agents.html": [
-"d45f1e8d8d0e9fa448283686421d3133",
-18673,
+"9492740ea1c09dcd6c218753dc79d81b",
+18915,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -45,8 +45,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/commercants.html": [
-"cda57acd57fe6c46f2729ac951fd4f53",
-16937,
+"9bc6671445103915dbfd4b567ad20d89",
+17278,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -80,8 +80,8 @@
 "text/css; charset=utf-8"
 ],
 "/en/business.html": [
-"297f2648f96060c204af01a7739fd59d",
-14882,
+"0fbccf4968c7d038975fa5d1629d39b5",
+15069,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
@@ -225,8 +225,8 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"68c7a96d57fa8b69cfa491541295418e",
-13274,
+"859aa927a6c4b16bc1a9748b807b5e76",
+13516,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
@@ -245,23 +245,23 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"6690817d37c8d91f9e907b01fe7af348",
-17794,
+"66026a9173a53c4aac4fd4798eb2209b",
+18058,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"f21f277b7166d9c9de810964d90e2232",
-15288,
+"affa7591c3e637a63ce68c755573e301",
+15475,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"344d991039e1c6d11f336f723fa3f100",
-18943,
+"4237c6db248aaa9f09624f004ef3dbf1",
+19207,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"c5303d1dadec219fc1bf4b8b30a7b2cd",
-16142,
+"dbb5353d84130ea98ad8d73347e20533",
+16329,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -310,38 +310,38 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"75576a77d1b2fb67d9081c7e17a750cc",
-9339,
+"2a04ed5289ecd85be6b3c1d577cd2d75",
+9438,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"26c5ff157d11d2c862123161c018e120",
-9241,
+"2f16db68a2dc15a51c82aae3623b8bf4",
+9340,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"f8223825a9a8c3ad69ea48628a0662a8",
-9771,
+"3de3291c15bf5410d0815ae2718ae592",
+9870,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"c0911871ae0a7ea4096a892163ed11fc",
-10240,
+"3d670e4b20fe598d5709a3b822bf19ee",
+10339,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"9d589ac4af06f2b72cc192a774c98cc5",
-9396,
+"d4967df08fd7e73efe0bd3387c133084",
+9495,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"828caa75646e47a0a40b22d6e23fad76",
-8844,
+"80f6dca32364322251820f7724d5c8cc",
+8943,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"8cab38386480eb341a84d7e91f1e9d6b",
-7278,
+"b6f8a69d10f94323b9cf170fdfc642c2",
+7366,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -700,8 +700,8 @@
 "image/webp"
 ],
 "/index.html": [
-"bfb9426913d926fd3dc88a4df2f15018",
-17460,
+"6755ed8ae967d1050c33232e05b23eed",
+17867,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
@@ -725,13 +725,13 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"fe6ddd8e63879c4676259fd4c99bc5a9",
-6187,
+"f79b31bc040dda3c8f81900f0b7b3c21",
+6275,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"855a2d8c9c3fb17d541c177631bf9974",
-16465,
+"c97c0d2d7c28652264de44d4830b6cea",
+16696,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
