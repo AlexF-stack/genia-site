@@ -1,7 +1,7 @@
 // Commande : paiement Mobile Money et téléchargement quand le serveur est prêt, sinon message WhatsApp.
-{const PR={junior:[2000,'Junior'],college:[3500,'Collège et lycée'],etudiant:[5000,'Étudiants'],pro:[10000,'Pro et entreprises']},$=s=>document.querySelector(s),cs=[...document.querySelectorAll('.cas input')],F=n=>n.toLocaleString('fr-FR').replace(/\s/g,'\u202f')+'\u00a0F';
-const vous=document.body.classList.contains('pro'),V=(a,b)=>vous?a:b,er=$('#er'),env=$('#env');let T=0,L=[],S=null;
-const calc=()=>{L=cs.filter(c=>c.checked).map(c=>c.value);T=L.reduce((a,i)=>a+PR[i][0],0);$('#tot').textContent=F(T);$('#det').textContent=L.length?L.map(i=>PR[i][1]).join(', ')+'.':V('Cochez un ou plusieurs e-books.','Coche un ou plusieurs e-books.');if(L.length)er.textContent='';if(S)env.textContent=T?'Payer '+F(T)+' et télécharger':'Payer et télécharger'};
+{const PR={junior:[2000,'Junior'],college:[3500,'Collège et lycée'],etudiant:[5000,'Étudiants'],pro:[10000,'Pro et entreprises']},$=s=>document.querySelector(s),cs=[...document.querySelectorAll('.cas input')],F=n=>n.toLocaleString('fr-FR').replace(/\s/g,'\u202f')+'\u00a0F\u00a0CFA',EU=n=>(n/655.957).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+'\u00a0€';
+const vous=/pro|enfants/.test(document.body.className),V=(a,b)=>vous?a:b,er=$('#er'),env=$('#env');let T=0,L=[],S=null;
+const calc=()=>{L=cs.filter(c=>c.checked).map(c=>c.value);T=L.reduce((a,i)=>a+PR[i][0],0);$('#tot').textContent=F(T);$('#det').textContent=L.length?L.map(i=>PR[i][1]).join(', ')+'. Environ '+EU(T)+'.':V('Cochez un ou plusieurs e-books.','Coche un ou plusieurs e-books.');if(L.length)er.textContent='';if(S)env.textContent=T?'Payer '+F(T)+' et télécharger':'Payer et télécharger'};
 cs.forEach(c=>c.addEventListener('change',calc));calc();
 document.querySelectorAll('[data-add]').forEach(a=>a.addEventListener('click',()=>{cs.find(c=>c.value==a.dataset.add).checked=true;calc()}));
 const wa=t=>{const a=document.createElement('a');a.href='https://wa.me/2290159037159?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';a.click()};
