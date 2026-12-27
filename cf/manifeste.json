@@ -70,8 +70,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
-"6189aee5e055236b31132a8042048fc5",
-2420,
+"5cc8ac0c119bc9bf2e54a8126eb5ee08",
+3744,
 "text/css; charset=utf-8"
 ],
 "/css/univers.css": [
@@ -659,9 +659,39 @@
 50639,
 "image/jpeg"
 ],
+"/img/s/bureau-m.webp": [
+"61e392499716a622b7e45975d19aff07",
+54036,
+"image/webp"
+],
+"/img/s/bureau.webp": [
+"45a84548210127eb7f35e67c0666c481",
+81464,
+"image/webp"
+],
+"/img/s/mains-m.webp": [
+"b688754029b0b8e045f8fb8f1488dd7f",
+35676,
+"image/webp"
+],
+"/img/s/mains.webp": [
+"555cca1a372f1443faaba8dbf1441f96",
+50156,
+"image/webp"
+],
+"/img/s/rue-m.webp": [
+"5936e720aebefc7ddf630c38bdfe76ac",
+57488,
+"image/webp"
+],
+"/img/s/rue.webp": [
+"b6ba4c5294701c1dd68eb7c989933f21",
+121102,
+"image/webp"
+],
 "/index.html": [
-"e07a6202d0c08c488a24f6c03cada839",
-16747,
+"e12a00de0d14b3c78fa92ac13909b794",
+17541,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
@@ -685,8 +715,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"10d752d75ee997f4d1aeddc12f0cbda7",
-6142,
+"fe6ddd8e63879c4676259fd4c99bc5a9",
+6187,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
