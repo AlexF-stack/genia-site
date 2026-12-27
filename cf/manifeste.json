@@ -70,8 +70,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
-"5cc8ac0c119bc9bf2e54a8126eb5ee08",
-3744,
+"6f010d814305d0ef2121b95015ca835b",
+4683,
 "text/css; charset=utf-8"
 ],
 "/css/univers.css": [
@@ -225,8 +225,8 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"cc8f6b1759d4c4c20efa0fa947a99ac5",
-13358,
+"68c7a96d57fa8b69cfa491541295418e",
+13274,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
@@ -347,6 +347,16 @@
 "/img/alex-c.webp": [
 "3cd8c4c57fa7b504f422d70879acbd48",
 37360,
+"image/webp"
+],
+"/img/alex-scene-m.webp": [
+"cd454f18c02c8c99db92b456c2560f00",
+36410,
+"image/webp"
+],
+"/img/alex-scene.webp": [
+"0de7f0d50aeb64ce254121c64c5f6cae",
+60418,
 "image/webp"
 ],
 "/img/alex.webp": [
@@ -630,33 +640,33 @@
 "image/webp"
 ],
 "/img/partage-agents.jpg": [
-"b54b081f631ee4011318479a88116e34",
-136450,
+"eee610e3f4d94d9f67250bd360a06662",
+104321,
 "image/jpeg"
 ],
 "/img/partage-cahiers.jpg": [
-"d690453826604a243b397b1da7fc9560",
-52843,
+"765dc982c722de2e992c16db3b52e752",
+52437,
 "image/jpeg"
 ],
 "/img/partage-commercants.jpg": [
-"0afa27776908f26f4862a63523df9dec",
-71267,
+"9bca75495318b2a52eb65eabdd6de2a6",
+63778,
 "image/jpeg"
 ],
 "/img/partage-enfants.jpg": [
-"e63256a981355e37103ed9c030dced24",
-77979,
+"6e4300f3479b6f80ae10329b30b3e607",
+63166,
 "image/jpeg"
 ],
 "/img/partage-etudiants.jpg": [
-"f8042d5ec788c7bf1498519be18d1cbb",
-98445,
+"70ba0120f903adefc4171371dd3a0929",
+73859,
 "image/jpeg"
 ],
 "/img/partage-pro.jpg": [
-"49f5f4fa84e83bd9d9cd7a0d781cb5b0",
-50639,
+"f8a566eee903c332099b502933d41bae",
+38665,
 "image/jpeg"
 ],
 "/img/s/bureau-m.webp": [
@@ -690,8 +700,8 @@
 "image/webp"
 ],
 "/index.html": [
-"e12a00de0d14b3c78fa92ac13909b794",
-17541,
+"bfb9426913d926fd3dc88a4df2f15018",
+17460,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
@@ -730,8 +740,8 @@
 "text/plain; charset=utf-8"
 ],
 "/sitemap.xml": [
-"e67a49d7707938ab2d488bcd95c26b86",
-2009,
+"b1a567ca3b6a1216fee46a2cef80e17a",
+12680,
 "application/xml; charset=utf-8"
 ]
 }
