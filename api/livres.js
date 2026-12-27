@@ -2,6 +2,7 @@
 import { get } from '@vercel/blob';
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
+const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
 export const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000 };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
 
@@ -51,7 +52,7 @@ export async function marquer(octets, ref) {
 const json = (o, s = 200) => Response.json(o, { status: s, headers: { 'cache-control': 'no-store' } });
 
 export async function GET(req) {
-  const c = conf(), q = new URL(req.url).searchParams, ref = q.get('ref'), id = q.get('livre');
+  const c = conf(), q = new URL(req.url).searchParams, ref = q.get('ref'), id = q.get('livre'), en = q.get('langue') === 'en';
   const pret = !!(c.pub && c.priv && c.sec && c.blob);
   if (!ref) return json(pret ? { pret, cle: c.pub, test: c.test } : { pret });
   if (!pret) return json({ erreur: 'attente' }, 503);
@@ -62,10 +63,10 @@ export async function GET(req) {
   if (!id) return json({ livres: l });
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
   try {
-    const b = await get(`livres/${id}.pdf`, { access: 'private' });
+    const b = await get(`livres/${en ? 'en-' : ''}${id}.pdf`, { access: 'private' });
     if (!b?.stream) throw new Error('fichier absent : ' + id);
     const pdf = await marquer(await new Response(b.stream).arrayBuffer(), ref);
     return new Response(pdf, { headers: { 'content-type': 'application/pdf', 'cache-control': 'no-store',
-      'content-disposition': `attachment; filename="Maitrise l IA - ${NOMS[id]}.pdf"` } });
+      'content-disposition': `attachment; filename="${en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id]}.pdf"` } });
   } catch (e) { console.error(e); return json({ erreur: 'service' }, 502); }
 }

@@ -5,7 +5,7 @@ Site statique dans `public/`, livraison des PDF dans `api/livres.js`.
 ## Vente automatique
 Sans ces réglages, le bouton d'achat ouvre WhatsApp.
 
-1. Vercel, Storage : créer un Blob **privé** lié au projet, y déposer `livres/junior.pdf`, `livres/college.pdf`, `livres/etudiant.pdf`, `livres/pro.pdf`.
+1. Vercel, Storage : créer un Blob **privé** lié au projet, y déposer `livres/junior.pdf`, `livres/college.pdf`, `livres/etudiant.pdf`, `livres/pro.pdf`, et les versions anglaises `livres/en-junior.pdf`, `livres/en-college.pdf`, `livres/en-etudiant.pdf`, `livres/en-pro.pdf`.
 2. Vercel, Environment Variables : `KKIAPAY_PUBLIC_KEY`, `KKIAPAY_PRIVATE_KEY`, `KKIAPAY_SECRET_KEY`.
 3. Essai : dans un déploiement Preview, ajouter `KKIAPAY_SANDBOX=1` avec les clés de test. Ce mode est ignoré en production.
 
@@ -14,7 +14,15 @@ Les prix sont à deux endroits : `api/livres.js` et `public/js/commande.js`. Cha
 **Ce dépôt est public : ne jamais y mettre les PDF complets ni les clés.**
 
 ## Assistant
-Le robot répond avec des réponses préparées (`public/js/bot.js`). Pour les questions libres, activer AI Gateway sur Vercel et régler `ASSISTANT_MODELE` (un identifiant `fournisseur/modele` de la liste officielle). Fixer un budget dans AI Gateway avant : chaque réponse est facturée.
+Le robot répond avec des réponses préparées (`public/js/bot.js`). Les questions libres vont à une vraie IA, sauf sur la page enfants, qui garde les réponses préparées. Deux voies :
+
+- **Vercel AI Gateway** : ajouter une carte, puis régler `ASSISTANT_MODELE` (identifiant `fournisseur/modele`).
+- **Service compatible OpenAI, sans carte** (Groq par exemple) : `ASSISTANT_URL`, `ASSISTANT_CLE`, `ASSISTANT_MODELE`. Ne pas utiliser la clé gratuite de Gemini : ses conditions excluent les sites que des mineurs peuvent visiter.
+
+`ASSISTANT_MAX_JOUR` limite les réponses par jour et par instance (500 par défaut). Le vrai plafond se règle chez le fournisseur.
+
+## Anglais
+Les pages anglaises sont dans `public/en/`, produites par `en.py` à partir de `pages.py`.
 
 ## Référencement
 Titres, descriptions, données structurées, `sitemap.xml` et `robots.txt` sont générés par `pages.py`. Après la mise en ligne, déclarer le site dans Google Search Console et envoyer le sitemap.
