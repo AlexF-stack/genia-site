@@ -1,32 +1,12 @@
 {
-"/3d/college.glb": [
-"20ac5686fa15ed9f24026051193cf8db",
-274584,
-"model/gltf-binary"
-],
-"/3d/etudiant.glb": [
-"9850b4a65e3bc0032a2ec39e039ea985",
-192816,
-"model/gltf-binary"
-],
-"/3d/junior.glb": [
-"23fe734a2afcf9ddd050a2a3e9471b18",
-326100,
-"model/gltf-binary"
-],
-"/3d/pro.glb": [
-"6879eaba1f1a14b54589bc4f782738ba",
-167776,
-"model/gltf-binary"
-],
 "/404.html": [
-"619d810a72a4cacd7ac701317cffcbf5",
-3582,
+"3d004e4d868a8fe3aff79a1121ef0def",
+3627,
 "text/html; charset=utf-8"
 ],
 "/agents.html": [
-"bc0b5b4c78ca85eb8c60348ef5bbd754",
-18660,
+"d45f1e8d8d0e9fa448283686421d3133",
+18673,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -45,8 +25,8 @@
 "image/png"
 ],
 "/carnet/index.html": [
-"98eeba507846c1b4cfceeb11d260a59b",
-886,
+"1401882bba4821af3f2b9f674ff206ed",
+994,
 "text/html; charset=utf-8"
 ],
 "/carnet/manifest.webmanifest": [
@@ -65,8 +45,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/commercants.html": [
-"7e2107d502155a68ca8c7caa1971ee97",
-15034,
+"3d9a363872a4ec2bc6eb004870cce698",
+14884,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -89,54 +69,39 @@
 8652,
 "text/css; charset=utf-8"
 ],
+"/css/photo.css": [
+"6189aee5e055236b31132a8042048fc5",
+2420,
+"text/css; charset=utf-8"
+],
 "/css/univers.css": [
 "78e64e0e27350e48ca6f4469668d2442",
 14893,
 "text/css; charset=utf-8"
 ],
-"/en/3d/college.glb": [
-"47c1b6ca63f0623a99e5b8c59b22d3e3",
-252936,
-"model/gltf-binary"
-],
-"/en/3d/etudiant.glb": [
-"78cd5d3fa6c9710b8cb27bc011bb774a",
-176648,
-"model/gltf-binary"
-],
-"/en/3d/junior.glb": [
-"814081c5cbc462fa7bf4f9dc25c0261c",
-308864,
-"model/gltf-binary"
-],
-"/en/3d/pro.glb": [
-"ff24ab78dd7b6d8256d51975f26fce44",
-168856,
-"model/gltf-binary"
-],
 "/en/business.html": [
-"1ddec7bb3881251e5ad9b8869a1b62c9",
-15370,
+"297f2648f96060c204af01a7739fd59d",
+14882,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
-"6f3046a0becdc1b54878cc2164a716a4",
-1022793,
+"b0c061ec7f8959346e10737549dffc2a",
+1396719,
 "application/pdf"
 ],
 "/en/extraits/master-ai-junior.pdf": [
-"cfe35474d033e0e2f4fff10cc7878d3d",
-1454987,
+"11d47ef6d6d10f5306bb0a90d7cd859b",
+1017239,
 "application/pdf"
 ],
 "/en/extraits/master-ai-students.pdf": [
-"6e86a73849ab70804a99dcdfc4b7337c",
-771387,
+"115130f21858be1a74000ce788505bad",
+1170144,
 "application/pdf"
 ],
 "/en/extraits/master-ai-teens.pdf": [
-"13282a5918e3cdc7592897ffa5cb00fb",
-1803338,
+"a8ccecf52283f6786664bfc0856f69a7",
+1125244,
 "application/pdf"
 ],
 "/en/img/c/college-1.webp": [
@@ -160,8 +125,8 @@
 "image/webp"
 ],
 "/en/img/c/college.webp": [
-"2fc470e7a58ce1d9c69062c9ba1e9ceb",
-29092,
+"0ce65107c493c5f80dc8fe0c119d2909",
+75806,
 "image/webp"
 ],
 "/en/img/c/etudiant-1.webp": [
@@ -185,8 +150,8 @@
 "image/webp"
 ],
 "/en/img/c/etudiant.webp": [
-"51deb0a347f444984a6d3e3bac410239",
-31446,
+"a872ca0ce80fe375bb37cf155b839f0d",
+79246,
 "image/webp"
 ],
 "/en/img/c/junior-1.webp": [
@@ -210,8 +175,8 @@
 "image/webp"
 ],
 "/en/img/c/junior.webp": [
-"bfeeb3d5f2601f997c5fbd8cee7d754d",
-29792,
+"dc5f9f68c307f358bfe2185d191ddf8f",
+70258,
 "image/webp"
 ],
 "/en/img/c/pro-1.webp": [
@@ -235,8 +200,8 @@
 "image/webp"
 ],
 "/en/img/c/pro.webp": [
-"951fcca5e191c7be60292016d2ddcd93",
-21352,
+"2ca0cd5e3fa365a14fe411265d91d18a",
+79640,
 "image/webp"
 ],
 "/en/img/partage-business.jpg": [
@@ -260,8 +225,8 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"37355d3ac8ce99fa16e97a6ad3aae323",
-13491,
+"cc8f6b1759d4c4c20efa0fa947a99ac5",
+13358,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
@@ -280,58 +245,58 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"d910b175a951d3fa4991ca4fd739dcda",
-18309,
+"6690817d37c8d91f9e907b01fe7af348",
+17794,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"88ab2ca3f52a0c35ea04b5b38adbe295",
-15789,
+"f21f277b7166d9c9de810964d90e2232",
+15288,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"5220b84bfc1db2842ab0f80f67b71a76",
-19472,
+"344d991039e1c6d11f336f723fa3f100",
+18943,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"0e713c052e35e2973f823062619d8826",
-16648,
+"c5303d1dadec219fc1bf4b8b30a7b2cd",
+16142,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
-"30c4643d94be7b2ceeb8d0c708da73ea",
-800108,
+"e64bdc08118d8082dd9ffbf199492fd4",
+1188371,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-college.pdf": [
-"0bfce5db7d49b4ffe77923cb56a82b62",
-1834478,
+"cabede548d8baa9eb56ef1df16525a8e",
+1156141,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-etudiant.pdf": [
-"10c84e0822f621a5b8f91197cef57aa4",
-793204,
+"4a30b9c6d3ad5b74163b0dd2b9117a0b",
+1166988,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-junior.pdf": [
-"c808e44b7bcf76fd5ef4975e82e65599",
-1483003,
+"3caf7c84e9891e60d2b8de6b1a10c3b3",
+1073186,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-pro.pdf": [
-"7097928d1c9accbd7f6465fe0001305a",
-1059108,
+"37cd3fa33fde0048bf3901493afe4a07",
+1408666,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-vente.pdf": [
-"351f159eabe26ee0f5d317291c199587",
-695893,
+"362fab376975bb0ae90861d1bd9c3d56",
+1043438,
 "application/pdf"
 ],
 "/extraits/maitrise-l-ia-visuel.pdf": [
-"9a4738e7f75926c6d5779c9b1ee30506",
-797008,
+"b33f5d30afa6820bf2c1efc4463dc191",
+1036036,
 "application/pdf"
 ],
 "/fonts/dm-mono.woff2": [
@@ -345,38 +310,38 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"e3e2b5a0777ecd004468b29ae4dc827d",
-9295,
+"75576a77d1b2fb67d9081c7e17a750cc",
+9339,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"fe16c1ce363aab8883aafc14dc205ff6",
-9197,
+"26c5ff157d11d2c862123161c018e120",
+9241,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"16172f9f6b6618f96c1a217aa19c5d08",
-9727,
+"f8223825a9a8c3ad69ea48628a0662a8",
+9771,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"8398f92886127d0eec893eaa2e009ce2",
-10196,
+"c0911871ae0a7ea4096a892163ed11fc",
+10240,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"324d66f4a4daf4407b9d8ad2176c2da3",
-9352,
+"9d589ac4af06f2b72cc192a774c98cc5",
+9396,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"8823ef39093c4a68d91aedd2a4b767a3",
-8800,
+"828caa75646e47a0a40b22d6e23fad76",
+8844,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"67de63315c6b8068c95c80751108b23a",
-7234,
+"8cab38386480eb341a84d7e91f1e9d6b",
+7278,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -410,8 +375,8 @@
 "image/webp"
 ],
 "/img/c/agent.webp": [
-"f95c42fe2c2817fc093400b6892af248",
-25736,
+"f247bdbeb3703ece5f13d2b3e18ab44d",
+102574,
 "image/webp"
 ],
 "/img/c/college-1.webp": [
@@ -435,13 +400,13 @@
 "image/webp"
 ],
 "/img/c/college.webp": [
-"a4fd3789db84ec598793e5bc61d00641",
-31178,
+"ea9c94370c163d43163a00f803cd7434",
+76150,
 "image/webp"
 ],
 "/img/c/entreprise.webp": [
-"a7a67c94d5aa3f246a861bd5b89c44fa",
-29814,
+"cad80e5d40093326d07907abb84e251d",
+67878,
 "image/webp"
 ],
 "/img/c/etudiant-1.webp": [
@@ -465,8 +430,8 @@
 "image/webp"
 ],
 "/img/c/etudiant.webp": [
-"f3e8a3b31f07bb32e5228b5a43bf3a84",
-33170,
+"1b026d5325f6b8ba1e032d3330302071",
+78814,
 "image/webp"
 ],
 "/img/c/junior-1.webp": [
@@ -490,8 +455,8 @@
 "image/webp"
 ],
 "/img/c/junior.webp": [
-"df2bf5207a3c3161180ba60333617728",
-30862,
+"b2426cb58f1768a53b68d65704082c4c",
+79226,
 "image/webp"
 ],
 "/img/c/pro-1.webp": [
@@ -515,13 +480,13 @@
 "image/webp"
 ],
 "/img/c/pro.webp": [
-"b6a96a7869f092dbd6e9f835b14804e0",
-22920,
+"158f3606d2ecf3d437c0d4112260ef61",
+77198,
 "image/webp"
 ],
 "/img/c/securite.webp": [
-"3303f7a76235ca5749b2e2951d4b55d3",
-35172,
+"563cffc8e780de26cf4289424a5bb8d3",
+64956,
 "image/webp"
 ],
 "/img/c/vente-1.webp": [
@@ -545,8 +510,8 @@
 "image/webp"
 ],
 "/img/c/vente.webp": [
-"fb5c76d36615d2fa83e815fd3465757c",
-23572,
+"59021b7f71e83feed825e91f7141a860",
+83046,
 "image/webp"
 ],
 "/img/c/visuel-1.webp": [
@@ -570,8 +535,8 @@
 "image/webp"
 ],
 "/img/c/visuel.webp": [
-"2c7188418f279a87ad8ca99fdf4a7c02",
-31984,
+"8d1970e146e30bb103ed74ccbac5b82f",
+41618,
 "image/webp"
 ],
 "/img/carnet.webp": [
@@ -579,24 +544,64 @@
 44688,
 "image/webp"
 ],
-"/img/h-eleve.webp": [
-"52055db90882deaec80ed65723262423",
-122470,
+"/img/h/accueil-m.webp": [
+"32207412b154a54568118061b1a960a6",
+19310,
 "image/webp"
 ],
-"/img/h-enfant.webp": [
-"8a7b2094e9101dd7245cbf640bfb1e66",
-96232,
+"/img/h/accueil.webp": [
+"ef128ead4faf786998220966b8f79a86",
+25252,
 "image/webp"
 ],
-"/img/h-etudiant.webp": [
-"78b4bdef9ec28f57273417603478ecb5",
-85774,
+"/img/h/agents-m.webp": [
+"e5faa00d9633a7776369c93787621a45",
+99314,
 "image/webp"
 ],
-"/img/h-pro.webp": [
-"2bce201d31981d44d77eaa687379b545",
-57156,
+"/img/h/agents.webp": [
+"803fa2c8f234d5c67dde308b6c0edd49",
+129148,
+"image/webp"
+],
+"/img/h/enfants-m.webp": [
+"08b20f0b9512ad6824484dafb3062931",
+41384,
+"image/webp"
+],
+"/img/h/enfants.webp": [
+"520f0ebad03aff139a889e96d7d523b3",
+49124,
+"image/webp"
+],
+"/img/h/etudiants-m.webp": [
+"8395ccf2493f9a6b5c37eb8139867fdf",
+68472,
+"image/webp"
+],
+"/img/h/etudiants.webp": [
+"2fcafdf1b9ee47d9f9bdf7dece907ced",
+79486,
+"image/webp"
+],
+"/img/h/pro-m.webp": [
+"06225c55256920ca92360221e3b54d3a",
+24018,
+"image/webp"
+],
+"/img/h/pro.webp": [
+"c611a720b48ea2a43266091b9cc1903d",
+27686,
+"image/webp"
+],
+"/img/h/vente-m.webp": [
+"2607092748b729a9f50138b99ce175e2",
+39392,
+"image/webp"
+],
+"/img/h/vente.webp": [
+"d0512e3fc78b6d2c5013c4466ee1a774",
+50388,
 "image/webp"
 ],
 "/img/logo.svg": [
@@ -624,29 +629,39 @@
 14532,
 "image/webp"
 ],
+"/img/partage-agents.jpg": [
+"b54b081f631ee4011318479a88116e34",
+136450,
+"image/jpeg"
+],
 "/img/partage-cahiers.jpg": [
-"d64d84048d8df5f3012fb0a1279e1af0",
-95086,
+"d690453826604a243b397b1da7fc9560",
+52843,
+"image/jpeg"
+],
+"/img/partage-commercants.jpg": [
+"0afa27776908f26f4862a63523df9dec",
+71267,
 "image/jpeg"
 ],
 "/img/partage-enfants.jpg": [
-"208e54e4922491bd31e502f4575f7caf",
-102631,
+"e63256a981355e37103ed9c030dced24",
+77979,
 "image/jpeg"
 ],
 "/img/partage-etudiants.jpg": [
-"fc87ed1bd6786c7cfb7a179ded4bebb4",
-110103,
+"f8042d5ec788c7bf1498519be18d1cbb",
+98445,
 "image/jpeg"
 ],
 "/img/partage-pro.jpg": [
-"e3cbc3a6b5886bfba4eb416a1ba398c7",
-97092,
+"49f5f4fa84e83bd9d9cd7a0d781cb5b0",
+50639,
 "image/jpeg"
 ],
 "/index.html": [
-"569f386b03fc4d03c66e92011650f8af",
-16880,
+"e07a6202d0c08c488a24f6c03cada839",
+16747,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
@@ -669,24 +684,14 @@
 4633,
 "text/javascript; charset=utf-8"
 ],
-"/js/scene.js": [
-"a7d57b0108b4283a3f0da6529994d3ae",
-666267,
-"text/javascript; charset=utf-8"
-],
-"/js/univers.js": [
-"af76bf59cbb0b14315eec36634555f92",
-2616,
-"text/javascript; charset=utf-8"
-],
 "/mentions.html": [
-"c6795bb361bdc9a43861253109c253ed",
-5807,
+"10d752d75ee997f4d1aeddc12f0cbda7",
+6142,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"0b5cbddbcc1f0e39c165810ec7fd9801",
-16963,
+"855a2d8c9c3fb17d541c177631bf9974",
+16465,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
