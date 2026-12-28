@@ -10,13 +10,13 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"4500cfe19e951e75f6ae35353608ed88",
+"331bb8efada37c0000f0b6cec2d173b1",
 19746,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"bfa4d182bebc6dc0707e5650779f661b",
-21583,
+"61776db32a61c9bdb01524dc383a2dd7",
+33524,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -60,7 +60,7 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"32fe1ccefd12878e7f28877d34b57d30",
+"5f05b9d2d026a80b1f7579c748355ebf",
 18101,
 "text/html; charset=utf-8"
 ],
@@ -75,8 +75,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/boutique.css": [
-"18572699df271f7b714503c4f752d8ff",
-3562,
+"ebfbcf372338a9668766038f120649d6",
+5050,
 "text/css; charset=utf-8"
 ],
 "/css/guides.css": [
@@ -105,7 +105,7 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"82bf13b3e2a79ef269b9bc575e04a17b",
+"d85aa9b0223f216011b9747333a10e9e",
 16374,
 "text/html; charset=utf-8"
 ],
@@ -140,7 +140,7 @@
 "image/webp"
 ],
 "/de/index.html": [
-"56e908ed23c9956d416232282b982353",
+"1c7bf4bd48bd713b6eb4a22e76330d6c",
 14798,
 "text/html; charset=utf-8"
 ],
@@ -155,17 +155,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"d0967ba1c595975ec96c91c4dac905ae",
+"540fdff20020d89f04e5e2190c4ee474",
 19851,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"8ed3fcebdd27ec78738e3a102f179948",
+"d2eff0a310bda9b98d1c50197af9198a",
 16918,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"d4cc38f0aedc989a3aba5c2d7162d696",
+"9a5869afa9a81ce8a5ab71aeb5b2f307",
 15954,
 "text/html; charset=utf-8"
 ],
@@ -310,7 +310,7 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"ac31c229b439957909f84ace1aab8aaf",
+"cb6ab1e6905198ff2c51fd5093a3a39a",
 14330,
 "text/html; charset=utf-8"
 ],
@@ -330,22 +330,22 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"6e307782f0ea40335287d1092da9f4ec",
+"2b45d4179c646f342f2b94dc0e266bf7",
 18923,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"62b3fb8986a54f48edf0739136071fdf",
+"1080854360ceac26deb3c839cedefedf",
 16354,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"d3eb47191b24f254ca47f1dbcc611f19",
+"6a389c5b414316286b765260c03c3a01",
 20119,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"608c857de5e5d19c525dfe9984d5a71b",
+"2261e417b28882c5d854cbc12a9714db",
 17253,
 "text/html; charset=utf-8"
 ],
@@ -395,37 +395,37 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"5acf3db320152f123587f57627a32870",
+"493642250917e9c4e0074b2d2aaabcb5",
 10191,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"6d7ffe08e03f80252661ddc6328c698b",
+"773afdc2c783da6429643c69fe6bd9f3",
 10093,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"5d146442db44e7f8ac9093b303636a06",
+"7e3b52684d1084c435fa49936e4631a1",
 10623,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"ed03e67f3b275d06deab1719ed81fef8",
+"cdaabfac00d90a62fbdc3a477b3e0b0a",
 11092,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"98378edfe42b60ae293088e5ccec471d",
+"e34370ffeeca24134583c98819dbdc04",
 10248,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"3cd078231366afc4bb9d40eeb218555f",
+"d13fdc846183da09c8e0c85003a8696e",
 9696,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"b74d6087196d4d9908ef9ed8b4f953c4",
+"b45c456e11d251d0b6436e641a4b7954",
 8119,
 "text/html; charset=utf-8"
 ],
@@ -810,7 +810,7 @@
 "image/webp"
 ],
 "/index.html": [
-"1072d5c15c7477be23627fb08fc2014a",
+"bf87e10841e0c7306f080d7436344108",
 19032,
 "text/html; charset=utf-8"
 ],
@@ -850,17 +850,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/robot.js": [
-"7cf8de98ea18da1dbce0a92687d1020b",
-21199,
+"1049c8a75d9fb831a8fc4d7e7134cb8d",
+21306,
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"f14b1bf06659f4e161fd8059439f8ea7",
+"7d8e7fa1b96231b8d935b3f5f5e5ed90",
 7357,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"1b419fc7b0e1681889896db15e5641b3",
+"13f1a129d5439222a27e5b105d6a1f2e",
 17620,
 "text/html; charset=utf-8"
 ],

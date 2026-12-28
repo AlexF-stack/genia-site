@@ -11,3 +11,10 @@ nav.rs{position:static;background:none;padding:0;display:flex;flex-wrap:wrap;gap
 @media(max-width:900px){#vendre .gr{grid-template-columns:minmax(0,1fr)}.svc ul{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.gr li,#vendre li{flex-direction:row;gap:16px;align-items:flex-start}.cv,#vendre .cv{flex:0 0 40%;padding:14px}.gr li>div:last-child{padding-top:0}.gr h3{font-size:1.28rem}.gr strong{font-size:1.5rem;padding-top:10px}.grt ul{grid-template-columns:minmax(0,1fr)}.pnr{gap:10px;padding-left:16px;font-size:.95rem}}
 @media(min-width:1000px){#apprendre .gr{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* formations */
+.fm{background:#3b1442;color:#fff4e2}.fm dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(24px,4vw,64px);margin:28px 0 0}.fm dt{font-weight:700;font-size:1.3rem}.fm dd{margin:6px 0 0;max-width:38ch}
+.fm li{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;border-top:1px solid #fff4e240;padding:16px 0}.fm h3{font-size:1.35rem;line-height:1.12}.fm .fn{align-self:center}.fm .fn p{margin:4px 0 0}
+.fm .nv{display:flex;flex-direction:column;justify-content:center;padding:14px 18px;border-radius:6px;background:#fff4e21a;color:inherit;text-decoration:none}.fm .nv.st{background:var(--ocre);color:#24102e}.fm .nv small{font-size:.94rem}.fm .nv b{font-size:1.4rem;line-height:1.2;letter-spacing:-.01em}.fm .nv i{font-style:normal;font-weight:600;font-size:.96rem;text-decoration:underline;text-underline-offset:4px;margin-top:4px}.fm .nv:hover{background:#fff4e2;color:#24102e}
+.fm .nb{margin:24px 0 0;max-width:62ch;font-size:1.05rem}
+@media(max-width:900px){.fm dl{grid-template-columns:minmax(0,1fr);gap:14px}.fm li{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fm .fn{grid-column:1/-1}}
+@media(max-width:620px){.fm li{grid-template-columns:minmax(0,1fr);gap:8px;padding:20px 0}.fm .nv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:12px 16px}.fm .nv b{text-align:right;font-size:1.3rem;grid-row:1/3;grid-column:2}.fm .nv i{margin:0}}
