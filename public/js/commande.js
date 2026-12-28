@@ -5,7 +5,7 @@ const calc=()=>{L=cs.filter(c=>c.checked).map(c=>c.value);T=L.reduce((a,i)=>a+PR
 cs.forEach(c=>c.addEventListener('change',calc));document.addEventListener('devise',calc);calc();
 document.querySelectorAll('[data-add]').forEach(a=>a.addEventListener('click',()=>{cs.find(c=>c.value==a.dataset.add).checked=true;calc()}));
 document.querySelectorAll('[data-lot]').forEach(a=>a.addEventListener('click',()=>{const v=a.dataset.lot.split(',');cs.forEach(c=>c.checked=v.includes(c.value));calc()}));
-const wa=t=>{const a=document.createElement('a');a.href='https://wa.me/2290159037159?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';a.click()};
+const M=()=>window.GENIA_M||{t(){},p:'',s:'direct'},wa=t=>{const a=document.createElement('a');a.href='https://wa.me/2290159037159?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';a.click()};
 const garde=r=>{try{localStorage.setItem('genia-ref',r)}catch{}};
 // Contrôle de la référence, puis liens de téléchargement
 const livrer=async(ref,essais)=>{const z=$('#dl');z.hidden=false;z.textContent='Vérification du paiement…';
@@ -14,11 +14,11 @@ const livrer=async(ref,essais)=>{const z=$('#dl');z.hidden=false;z.textContent='
   if(i<essais-1)await new Promise(o=>setTimeout(o,3000))}
  z.textContent=V('Paiement non confirmé pour la référence ','Paiement non confirmé pour la référence ')+ref+'. '+V('Réessayez dans une minute, ou écrivez à Alex sur WhatsApp avec cette référence.','Réessaie dans une minute, ou écris à Alex sur WhatsApp avec cette référence.')};
 const echec=()=>{env.disabled=false;er.textContent=V('Le paiement n’a pas abouti. Vous pouvez réessayer.','Le paiement n’a pas abouti. Tu peux réessayer.')};
-const payer=async()=>{env.disabled=true;try{const r=await(await fetch('api/payer',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({livres:L,page:location.pathname.slice(1).replace(/\.html$/,'')})})).json();if(!r.url)throw 0;garde(r.ref);location.href=r.url}catch{echec()}};
+const payer=async()=>{env.disabled=true;try{const r=await(await fetch('api/payer',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({livres:L,p:M().p,s:M().s,page:location.pathname.slice(1).replace(/\.html$/,'')})})).json();if(!r.url)throw 0;garde(r.ref);location.href=r.url}catch{echec()}};
 addEventListener('pageshow',()=>env.disabled=false);
 env.addEventListener('click',()=>{if(!L.length){er.textContent=V('Cochez au moins un e-book.','Coche au moins un e-book.');cs[0].focus();return}
- if(S&&S.mode=='fedapay')payer();
+ M().t('commande');if(S&&S.mode=='fedapay')payer();
  else if(S&&window.openKkiapayWidget)openKkiapayWidget({amount:T,key:S.cle,sandbox:S.test,partnerId:'genia.'+L.join('.'),data:L.join(','),theme:'#f2503b'});
- else wa('Bonjour Alex, je veux acheter : '+L.map(i=>(i=='pro'?'Maîtrisez l’IA au travail':PR[i][0]>=7500?PR[i][1]:'Maîtrise l’IA '+PR[i][1])).join(', ')+(L.length>1?', avec le bonus Vingt affiches':'')+'. Total : '+PX.xof(T).replace(/[\u202f\u00a0]/g,' ')+'.')});
+ else wa('Bonjour Alex, je veux acheter : '+L.map(i=>(i=='pro'?'Maîtrisez l’IA au travail':PR[i][0]>=7500?PR[i][1]:'Maîtrise l’IA '+PR[i][1])).join(', ')+(L.length>1?', avec le bonus Vingt affiches':'')+'. Total : '+PX.xof(T).replace(/[\u202f\u00a0]/g,' ')+'.'+(M().p?' Code partenaire : '+M().p+'.':''))});
 $('#rf').addEventListener('submit',e=>{e.preventDefault();const v=$('#ref').value.trim();if(v)livrer(v,1)});
 fetch('api/livres').then(r=>r.ok?r.json():{}).then(s=>{if(!s.pret)return;if(s.mode=='fedapay'){S=s;document.body.classList.add('paye');calc();let m='';try{m=localStorage.getItem('genia-ref')||''}catch{}const q=new URLSearchParams(location.search),i=q.get('id'),c=q.get('cle');if(/^\d+$/.test(i)&&/^[0-9a-f]{24}$/.test(c)){m='f'+i+'-'+c;history.replaceState(null,'',location.pathname+'#commande');document.querySelector('#commande').scrollIntoView();q.get('status')=='approved'?livrer(m,6):echec()}$('#ref').value=m;return}const k=document.createElement('script');k.src='https://cdn.kkiapay.me/k.js';k.onload=()=>{S=s;document.body.classList.add('paye');calc();addSuccessListener(r=>livrer(r.transactionId,6));addFailedListener(()=>{er.textContent=V('Le paiement n’a pas abouti. Vous pouvez réessayer.','Le paiement n’a pas abouti. Tu peux réessayer.')});let m='';try{m=localStorage.getItem('genia-ref')||''}catch{}$('#ref').value=m};document.head.append(k)}).catch(()=>{})}
