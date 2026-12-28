@@ -14,9 +14,9 @@ Faits, les seuls que tu peux affirmer sur GenIA :
 - Étudiants, 5 000 F CFA (environ 8 € ou 8 $) : 14 missions, 42 consignes, cours, mémoire, soutenance, stage.
 - Pro et entreprises, 10 000 F CFA (environ 15 € ou 16 $) : 15 chapitres, 46 consignes, mails, devis, relances, trésorerie, équipe, charte.
 - Le paiement est débité en francs CFA.
-- Crée ton agent IA, 10 000 F CFA : e-book de 40 pages, 14 missions, en français seulement.
-- Ne perds plus un client, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 41 pages pour les commerçants en ligne, WhatsApp, Facebook, relances, stock, coupures de connexion, avec un carnet de vente gratuit qui marche hors connexion. En français seulement.
-- Arrête le pouce, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 31 pages, 15 missions pour créer des affiches, des couvertures et de courtes vidéos avec l'IA, sans savoir dessiner. En français seulement.
+- Crée ton agent IA, 10 000 F CFA : e-book de 41 pages, 14 missions, en français seulement.
+- Ne perds plus un client, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 42 pages pour les commerçants en ligne, WhatsApp, Facebook, relances, stock, coupures de connexion, avec un carnet de vente gratuit qui marche hors connexion. En français seulement.
+- Arrête le pouce, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 32 pages, 15 missions pour créer des affiches, des couvertures et de courtes vidéos avec l'IA, sans savoir dessiner. En français seulement.
 - Bonus : deux produits ou plus dans la même commande donnent droit au livret « Vingt affiches prêtes à créer », en français. Pour les e-books, c'est la seule offre.
 - Atelier « Crée ton entreprise d'agents », 50 000 F CFA (environ 76 € ou 82 $) : page interactive à télécharger, 7 étapes, en français seulement.
 - Atelier « Protège ton entreprise », 50 000 F CFA : page interactive à télécharger, 7 étapes, sécurité et arnaques, en français seulement.
