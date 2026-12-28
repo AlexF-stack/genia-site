@@ -10,12 +10,12 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"331bb8efada37c0000f0b6cec2d173b1",
+"4170dbf343f7efbee34f4bd517737b01",
 19746,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"f12931fbb42f5d01e5b8e28ad82b7a25",
+"62191561b7c0f56c9aa863d979e34a12",
 35118,
 "text/html; charset=utf-8"
 ],
@@ -60,7 +60,7 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"5f05b9d2d026a80b1f7579c748355ebf",
+"c84050938702d315f4afbfc263de14d2",
 18101,
 "text/html; charset=utf-8"
 ],
@@ -105,7 +105,7 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"d85aa9b0223f216011b9747333a10e9e",
+"2bc14f5282aa0be2af534f14ace8e8a2",
 16374,
 "text/html; charset=utf-8"
 ],
@@ -140,7 +140,7 @@
 "image/webp"
 ],
 "/de/index.html": [
-"1c7bf4bd48bd713b6eb4a22e76330d6c",
+"a64483ba7dc4b07491430d265d053f33",
 14798,
 "text/html; charset=utf-8"
 ],
@@ -155,17 +155,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"540fdff20020d89f04e5e2190c4ee474",
+"598e014a3dc937455912c7d2b7e7b6ca",
 19851,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"d2eff0a310bda9b98d1c50197af9198a",
+"b36c02b8f4e9402a4438abb8a599acc8",
 16918,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"9a5869afa9a81ce8a5ab71aeb5b2f307",
+"51df02f129f9d4bc12e4c319b3e69b82",
 15954,
 "text/html; charset=utf-8"
 ],
@@ -310,7 +310,7 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"cb6ab1e6905198ff2c51fd5093a3a39a",
+"f8b7e9920e260104a202f4b985e5f246",
 14330,
 "text/html; charset=utf-8"
 ],
@@ -330,22 +330,22 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"2b45d4179c646f342f2b94dc0e266bf7",
+"1473023cc85eb249e64ef34ae10f7e9f",
 18923,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"1080854360ceac26deb3c839cedefedf",
+"ef45a616f192d12e409c7c2be5c1fe96",
 16354,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"6a389c5b414316286b765260c03c3a01",
+"8a3ec542bd8b5fd603fb26ad9b2546d2",
 20119,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"2261e417b28882c5d854cbc12a9714db",
+"604d22b85b9044d79fad8be4e23ccc26",
 17253,
 "text/html; charset=utf-8"
 ],
@@ -395,37 +395,37 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"493642250917e9c4e0074b2d2aaabcb5",
+"cf2086677aee3ddf1bcf40b04a8782c9",
 10191,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"773afdc2c783da6429643c69fe6bd9f3",
+"ab142ccccd8731c89e56bf1171b7b2fc",
 10093,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"7e3b52684d1084c435fa49936e4631a1",
+"c1469b8dd7247913e3bd6e7f50a7834e",
 10623,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"cdaabfac00d90a62fbdc3a477b3e0b0a",
+"ac95e153104178a70f49c0595073eb3a",
 11092,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"e34370ffeeca24134583c98819dbdc04",
+"1146229a74a66d7a68db168968eda11d",
 10248,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"d13fdc846183da09c8e0c85003a8696e",
+"ea708406953ea3f9ed92b90d3d356152",
 9696,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"b45c456e11d251d0b6436e641a4b7954",
+"4d8502e058fda12bbb1dc095085ab166",
 8119,
 "text/html; charset=utf-8"
 ],
@@ -810,7 +810,7 @@
 "image/webp"
 ],
 "/index.html": [
-"bf87e10841e0c7306f080d7436344108",
+"86fd87ff45eba531e2e7a68dce185f2f",
 19032,
 "text/html; charset=utf-8"
 ],
@@ -850,17 +850,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/robot.js": [
-"1049c8a75d9fb831a8fc4d7e7134cb8d",
-21306,
+"a5f577fb0d85a94a4ff39751ecf7f025",
+21296,
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"7d8e7fa1b96231b8d935b3f5f5e5ed90",
+"2a929819850b103bfdaac15feb0c982c",
 7357,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"13f1a129d5439222a27e5b105d6a1f2e",
+"22e783ba00d0892ed07a8b5294ab8f28",
 17620,
 "text/html; charset=utf-8"
 ],
