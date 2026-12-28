@@ -10,12 +10,12 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"4170dbf343f7efbee34f4bd517737b01",
+"c313c89cd45811f66f0794871fecb6fb",
 19746,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"62191561b7c0f56c9aa863d979e34a12",
+"5ddd59a55a037386b8aaeff304919501",
 35118,
 "text/html; charset=utf-8"
 ],
@@ -60,7 +60,7 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"c84050938702d315f4afbfc263de14d2",
+"fb08754e007e8df92a644a9950750ed8",
 18101,
 "text/html; charset=utf-8"
 ],
@@ -70,8 +70,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/bot.css": [
-"c47c93aa2c656fff802b3fa7971f06d9",
-8110,
+"5cf0a7b3e7a9589a109558f60d8966c8",
+8281,
 "text/css; charset=utf-8"
 ],
 "/css/boutique.css": [
@@ -105,7 +105,7 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"2bc14f5282aa0be2af534f14ace8e8a2",
+"c64717b3cc1b521bc2c9e813545ca905",
 16374,
 "text/html; charset=utf-8"
 ],
@@ -140,7 +140,7 @@
 "image/webp"
 ],
 "/de/index.html": [
-"a64483ba7dc4b07491430d265d053f33",
+"568e17437d948a5eee3e699e963f975e",
 14798,
 "text/html; charset=utf-8"
 ],
@@ -155,17 +155,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"598e014a3dc937455912c7d2b7e7b6ca",
+"107f6ae16cbc52bf9ddbf22c674b96b4",
 19851,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"b36c02b8f4e9402a4438abb8a599acc8",
+"e9e0974de8788af75f9e98e11d6f46e1",
 16918,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"51df02f129f9d4bc12e4c319b3e69b82",
+"d4269c2811d8b31efdc6438555586270",
 15954,
 "text/html; charset=utf-8"
 ],
@@ -310,13 +310,13 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"f8b7e9920e260104a202f4b985e5f246",
+"4a1f1ae4b72fe1f71cc7c5a72ad0d55c",
 14330,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
-"76dd024761524dab61e8e30307d082ee",
-13275,
+"515d4c77af1cdfa956988e27a6598143",
+13338,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/commande.js": [
@@ -330,22 +330,22 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"1473023cc85eb249e64ef34ae10f7e9f",
+"4452847d1271767d0a82a1f7abed229e",
 18923,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"ef45a616f192d12e409c7c2be5c1fe96",
+"76a5ff6a50860583c6ccf49f137e91ac",
 16354,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"8a3ec542bd8b5fd603fb26ad9b2546d2",
+"0274a72427a11cec06124d61b4b9fd29",
 20119,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"604d22b85b9044d79fad8be4e23ccc26",
+"e7fb19d316a99fe4fb584e407acd3882",
 17253,
 "text/html; charset=utf-8"
 ],
@@ -395,37 +395,37 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"cf2086677aee3ddf1bcf40b04a8782c9",
+"4590cf8b7a94784164db966bf56ddaf2",
 10191,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"ab142ccccd8731c89e56bf1171b7b2fc",
+"ea9ff365396fafb46c379961ea8032a7",
 10093,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"c1469b8dd7247913e3bd6e7f50a7834e",
+"9637ae6604ccab84fd66312cfe8260fa",
 10623,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"ac95e153104178a70f49c0595073eb3a",
+"c9e07faa392c54fe25e035e4e08a401f",
 11092,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"1146229a74a66d7a68db168968eda11d",
+"41103904c07f1a1d18329e3b0a1981f9",
 10248,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"ea708406953ea3f9ed92b90d3d356152",
+"c62e586684873bde804f262e1ee8ece7",
 9696,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"4d8502e058fda12bbb1dc095085ab166",
+"c67b9417cbbc0de575247674bcb10925",
 8119,
 "text/html; charset=utf-8"
 ],
@@ -810,13 +810,13 @@
 "image/webp"
 ],
 "/index.html": [
-"86fd87ff45eba531e2e7a68dce185f2f",
+"b6f9ab3e4a8bf53d9fee89b233f905e6",
 19032,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
-"d4ca2c8c14452c224ec0c2e3a9d13c51",
-16002,
+"d982dd7b6e0caac1297d946e51399cef",
+16065,
 "text/javascript; charset=utf-8"
 ],
 "/js/boutique.js": [
@@ -850,17 +850,17 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/robot.js": [
-"a5f577fb0d85a94a4ff39751ecf7f025",
-21296,
+"c9ff264bfee49e256d20878164c00dc9",
+23481,
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"2a929819850b103bfdaac15feb0c982c",
-7357,
+"314032cafef9265a7e66da8cc0e5e74c",
+7534,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"22e783ba00d0892ed07a8b5294ab8f28",
+"86baf9fd80d80e1b6c80604c037799da",
 17620,
 "text/html; charset=utf-8"
 ],
