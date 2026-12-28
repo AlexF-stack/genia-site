@@ -10,13 +10,13 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"c313c89cd45811f66f0794871fecb6fb",
+"5758fdc7d26484a630d6e453033debc5",
 19746,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"5ddd59a55a037386b8aaeff304919501",
-35118,
+"6e9d190ec876db245b057ced42cc8f30",
+37074,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -60,7 +60,7 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"fb08754e007e8df92a644a9950750ed8",
+"64794cf56505257208cb8ece27fd42ab",
 18101,
 "text/html; charset=utf-8"
 ],
@@ -75,8 +75,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/boutique.css": [
-"ebfbcf372338a9668766038f120649d6",
-5050,
+"4103e3a4af4e5760ad3607e7b80a24ff",
+5794,
 "text/css; charset=utf-8"
 ],
 "/css/guides.css": [
@@ -340,12 +340,12 @@
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"0274a72427a11cec06124d61b4b9fd29",
+"281314b8a2f00de678e5926b30612138",
 20119,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"e7fb19d316a99fe4fb584e407acd3882",
+"28a2a9860a2c5965ea8c7815dc7cb8e5",
 17253,
 "text/html; charset=utf-8"
 ],
@@ -395,37 +395,37 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"4590cf8b7a94784164db966bf56ddaf2",
+"d6ff7f35370517bf20c978a758dd54a3",
 10191,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"ea9ff365396fafb46c379961ea8032a7",
+"8474b26011868e258e1fa84d8b6dfb40",
 10093,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"9637ae6604ccab84fd66312cfe8260fa",
+"591a2693bb797bdc463f06414e59a31e",
 10623,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"c9e07faa392c54fe25e035e4e08a401f",
+"33330d9fa3cde196f6e1fa3cfc54d987",
 11092,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"41103904c07f1a1d18329e3b0a1981f9",
+"9ee952fa1459f0d76560ed15a32f0ed1",
 10248,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"c62e586684873bde804f262e1ee8ece7",
+"9256ff10553859d474eb75b158d6e33c",
 9696,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"c67b9417cbbc0de575247674bcb10925",
+"d872deac49e78b5ffad43504a0394965",
 8119,
 "text/html; charset=utf-8"
 ],
@@ -810,13 +810,13 @@
 "image/webp"
 ],
 "/index.html": [
-"b6f9ab3e4a8bf53d9fee89b233f905e6",
+"40fa8c1d7634a0d035f5725fb6846706",
 19032,
 "text/html; charset=utf-8"
 ],
 "/js/bot.js": [
-"d982dd7b6e0caac1297d946e51399cef",
-16065,
+"7cb067df17781658a00e31171cb617de",
+16189,
 "text/javascript; charset=utf-8"
 ],
 "/js/boutique.js": [
@@ -855,12 +855,12 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"314032cafef9265a7e66da8cc0e5e74c",
+"0ab9c0777dbbdb7a6cffe5ff7ed16589",
 7534,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"86baf9fd80d80e1b6c80604c037799da",
+"a88a813072a73a7d960133487e74839f",
 17620,
 "text/html; charset=utf-8"
 ],
