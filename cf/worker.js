@@ -159,6 +159,7 @@ const GUIDES = /^guide(s|-[a-z-]{3,60})$/;
 const source = (s) => SOURCES.includes(s) ? s : 'autre';
 const jour = () => new Date().toISOString().slice(0, 10);
 const CODE = /^[a-z0-9]{3,20}$/;
+const STATUTS = ['afaire', 'envoye', 'relance', 'oui', 'non'];
 
 async function codeValide(e, p) {
   if (typeof p !== 'string' || !CODE.test(p) || !e.MESURES) return '';
@@ -210,15 +211,34 @@ async function chiffres(req, e) {
       if (!l.length || !l.every((i) => Object.hasOwn(PRIX, i)) || (q.partenaire && !await codeValide(e, q.partenaire))) return json({ erreur: 'demande' }, 400);
       await noterVente(e, { ref: 'm' + crypto.randomUUID().slice(0, 8), panier: l, montant: l.reduce((s, i) => s + PRIX[i], 0), partenaire: q.partenaire, source: q.source });
     } else if (q.action === 'annuler' && /^[mfk][\w-]{1,45}$/.test(q.ref)) await D.prepare('DELETE FROM ventes WHERE ref = ?').bind(q.ref).run();
-    else return json({ erreur: 'demande' }, 400);
+    else if (q.action === 'taux' && CODE.test(q.code) && Number.isInteger(q.taux) && q.taux >= 0 && q.taux <= 60) await D.prepare('UPDATE partenaires SET taux = ? WHERE code = ?').bind(q.taux, q.code).run();
+    else if (q.action === 'versement' && await codeValide(e, q.code) && Number.isInteger(q.montant) && q.montant > 0 && q.montant < 1e8) await D.prepare('INSERT INTO versements (id, jour, code, montant) VALUES (?, ?, ?, ?)').bind(crypto.randomUUID().slice(0, 12), jour(), q.code, q.montant).run();
+    else if (q.action === 'annuler-versement' && /^[\w-]{12}$/.test(q.id)) await D.prepare('DELETE FROM versements WHERE id = ?').bind(q.id).run();
+    else if (q.action === 'objectif' && Number.isInteger(q.ventes) && q.ventes > 0 && q.ventes < 1e6 && /^20\d\d-[01]\d-[0-3]\d$/.test(q.fin)) await D.prepare("INSERT INTO reglages (cle, valeur) VALUES ('objectif', ?) ON CONFLICT (cle) DO UPDATE SET valeur = excluded.valeur").bind(JSON.stringify({ ventes: q.ventes, debut: jour(), fin: q.fin })).run();
+    else if (q.action === 'statut' && STATUTS.includes(q.statut)) await D.prepare('UPDATE contacts SET statut = ?, maj = ? WHERE lien = ?').bind(q.statut, jour(), String(q.lien)).run();
+    else if (q.action === 'contact') {
+      const lien = String(q.lien || '').trim(), nom = String(q.nom || '').trim().slice(0, 60), sujet = String(q.sujet || '').trim().slice(0, 160), ab = Number(q.abonnes) || 0;
+      if (!nom || lien.length > 200 || !/^https:\/\/[\w.-]+\.[a-z]{2,}(\/|$)/i.test(lien) || !Object.hasOwn(PRIX, q.produit) || !Number.isInteger(ab) || ab < 0) return json({ erreur: 'demande' }, 400);
+      const r = await D.prepare("INSERT OR IGNORE INTO contacts (lien, nom, abonnes, pays, langue, produit, sujet, statut, maj) VALUES (?, ?, ?, ?, ?, ?, ?, 'afaire', ?)")
+        .bind(lien, nom, ab, /^[A-Z]{2}$/.test(q.pays) ? q.pays : '??', q.langue === 'en' ? 'en' : 'fr', q.produit, sujet, jour()).run();
+      if (!r.meta.changes) return json({ erreur: 'existe' }, 409);
+    } else return json({ erreur: 'demande' }, 400);
   }
-  const n = new URL(req.url).searchParams.get('jours') === '7' ? 7 : 14, depuis = new Date(Date.now() - (n - 1) * 864e5).toISOString().slice(0, 10);
-  const par = (c) => D.prepare(`SELECT ${c} AS nom, type, SUM(n) AS n FROM compte WHERE jour >= ? GROUP BY ${c}, type`).bind(depuis);
-  const [so, jo, pa, pg, pt, ve, pc] = (await D.batch([par('source'), par('jour'), par('pays'), par('page'),
-    D.prepare('SELECT p.code, p.nom, p.taux, COUNT(v.ref) AS ventes, COALESCE(SUM(v.commission), 0) AS du FROM partenaires p LEFT JOIN ventes v ON v.partenaire = p.code GROUP BY p.code ORDER BY du DESC, p.nom'),
-    D.prepare('SELECT ref, jour, panier, montant, source, partenaire, commission FROM ventes WHERE jour >= ? ORDER BY jour DESC, rowid DESC LIMIT 200').bind(depuis),
-    D.prepare("SELECT partenaire AS nom, type, SUM(n) AS n FROM compte WHERE jour >= ? AND partenaire <> '' GROUP BY partenaire, type").bind(depuis)])).map((x) => x.results);
-  return json({ jours: n, depuis, source: so, jour: jo, pays: pa, page: pg, partenaires: pt, ventes: ve, trafic: pc, prix: PRIX });
+  const n = [7, 30, 90].find((x) => String(x) === new URL(req.url).searchParams.get('jours')) || 30, le = (k) => new Date(Date.now() - k * 864e5).toISOString().slice(0, 10);
+  const depuis = le(n - 1), avant = le(2 * n - 1);
+  const par = (c, plus = '') => D.prepare(`SELECT ${c} AS nom, type, SUM(n) AS n FROM compte WHERE jour >= ? AND source <> 'test' ${plus} GROUP BY ${c}, type`).bind(depuis);
+  const r = (await D.batch([par('source'), par('jour'), par('pays'), par('page'), par('langue'), par('partenaire', "AND partenaire <> ''"),
+    D.prepare("SELECT type, SUM(n) AS n FROM compte WHERE jour >= ? AND jour < ? AND source <> 'test' GROUP BY type").bind(avant, depuis),
+    D.prepare('SELECT COUNT(*) AS ventes, COALESCE(SUM(montant), 0) AS montant, COALESCE(SUM(commission), 0) AS commission FROM ventes WHERE jour >= ? AND jour < ?').bind(avant, depuis),
+    D.prepare(`SELECT p.code, p.nom, p.taux, p.cree, (SELECT COUNT(*) FROM ventes v WHERE v.partenaire = p.code) AS ventes,
+      (SELECT COALESCE(SUM(commission), 0) FROM ventes v WHERE v.partenaire = p.code) AS gagne, (SELECT COALESCE(SUM(montant), 0) FROM versements w WHERE w.code = p.code) AS verse FROM partenaires p ORDER BY gagne DESC, p.nom`),
+    D.prepare('SELECT ref, jour, panier, montant, source, partenaire, commission FROM ventes WHERE jour >= ? ORDER BY jour DESC, rowid DESC LIMIT 2000').bind(depuis),
+    D.prepare('SELECT id, jour, code, montant FROM versements ORDER BY jour DESC, rowid DESC LIMIT 100'),
+    D.prepare('SELECT * FROM contacts ORDER BY abonnes DESC LIMIT 500'),
+    D.prepare("SELECT valeur FROM reglages WHERE cle = 'objectif'")])).map((x) => x.results);
+  const ob = r[12][0] ? JSON.parse(r[12][0].valeur) : null;
+  if (ob) ob.faites = (await D.prepare('SELECT COUNT(*) AS n FROM ventes WHERE jour >= ? AND jour <= ?').bind(ob.debut, ob.fin).first()).n;
+  return json({ jours: n, depuis, source: r[0], jour: r[1], pays: r[2], page: r[3], langue: r[4], trafic: r[5], avant: { types: r[6], ...r[7][0] }, partenaires: r[8], ventes: r[9], versements: r[10], contacts: r[11], objectif: ob, prix: PRIX, paiement: !!feda(e).cle && await stock(e) });
 }
 
 export default {
