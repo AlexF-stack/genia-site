@@ -1,7 +1,8 @@
 .bot{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(76px,16svh,180px);z-index:40;display:flex;flex-direction:column;align-items:flex-end;gap:10px;color:#24102e;pointer-events:none}
 .bot>*{pointer-events:auto}.bot[hidden]{display:none}
 .bt-r{position:relative;width:118px;height:auto;border:0;background:none;padding:0;cursor:pointer;animation:bnt .5s cubic-bezier(.2,1.6,.4,1) both}.bt-r .rb{filter:drop-shadow(0 10px 14px #0006)}
-.bt-t{background:#fff;border-radius:20px 20px 6px 20px;padding:12px 40px 12px 16px;font-weight:600;font-size:1rem;line-height:1.3;max-width:min(270px,calc(100vw - 40px));box-shadow:0 12px 30px #0004;position:relative;border:0;text-align:left;cursor:pointer;font-family:inherit;color:inherit;animation:bnt .4s cubic-bezier(.2,1.5,.4,1) both}
+.bt-tw{background:#fff;border-radius:20px 20px 6px 20px;width:max-content;max-width:min(320px,calc(100vw - 32px));box-shadow:0 12px 30px #0004;padding:4px 8px 8px}
+.bt-t{display:block;width:100%;background:none;padding:10px 40px 8px 10px;font-weight:600;font-size:1.02rem;line-height:1.36;border:0;text-align:left;cursor:pointer;font-family:inherit;color:inherit;animation:bnt .4s cubic-bezier(.2,1.5,.4,1) both}
 .bt-f{position:absolute;right:4px;top:4px;width:34px;height:34px;border:0;background:none;cursor:pointer;font:600 1.3rem/1 Outfit;color:#5b4a69}
 .bt-tw{position:relative}
 @keyframes bnt{from{opacity:0;transform:translateY(24px) scale(.6)}}
@@ -16,18 +17,31 @@
 @media(max-width:600px){.bot{bottom:clamp(20px,13svh,120px)}.bt-r{width:84px}.bt-p{height:min(78dvh,600px)}}
 @media(prefers-reduced-motion:reduce){.bot *{animation:none!important}}
 
-/* le robot vivant */
+/* le robot vivant : corps, tête tournée (planche d'images), mains, visage dessiné */
 .bot:has(.bt-p:not([hidden])){bottom:12px}@media(max-height:560px){.bot{bottom:14px}.bt-r{width:70px}}
-.rb{position:relative;display:block;aspect-ratio:449/617}.rb .te{position:absolute;inset:0;transform-origin:52% 66%;animation:rb-t 7s ease-in-out infinite}
-.rb img{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-width:none;filter:none!important}
-.rb .r-yeux{translate:var(--ox,0) var(--oy,0);transform-origin:64% 42.8%;animation:rb-c 4.4s infinite}
-.rb .r-bouche{transform-origin:63% 51.8%}.rb.parle .r-bouche{animation:rb-p .26s ease-in-out infinite alternate}
-.rb .r-g{transform-origin:20% 74%;animation:rb-g 3.4s ease-in-out infinite}.rb .r-d{transform-origin:78% 76%;animation:rb-d 8s ease-in-out infinite}
-.bt-r .rb{animation:rb-s 8s ease-in-out infinite}.bt-r:hover .rb .r-d,.rb.parle .r-d{animation-duration:2.6s}
-@keyframes rb-t{0%,100%{transform:rotate(0)}18%{transform:rotate(5deg)}36%{transform:rotate(5deg) translateY(-1%)}55%{transform:rotate(-6deg)}74%{transform:rotate(-6deg) translateY(-1%)}}
-@keyframes rb-c{0%,44%,48%,90%,94%,100%{transform:scaleY(1)}46%,92%{transform:scaleY(.08)}}
-@keyframes rb-p{from{transform:scaleY(.8)}to{transform:scaleY(3.1) scaleX(.82)}}
-@keyframes rb-g{50%{transform:rotate(9deg) translateY(-2%)}}
-@keyframes rb-d{0%,34%,100%{transform:none}5%,11%,17%,23%{transform:translate(2%,-24%) rotate(-26deg)}8%,14%,20%,27%{transform:translate(5%,-22%) rotate(20deg)}}
-@keyframes rb-s{0%,40%,100%{transform:none}4%{transform:translateY(-15%)}8%{transform:translateY(0) scale(1.05,.95)}11%{transform:none}}
+.bt-a{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 2px 0 10px}.bt-a>a,.bt-a>button:not(.bt-s){min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid #3b1442;background:#fff;color:#3b1442;font:600 .96rem/1.2 Outfit,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}.bt-a>.pr:not(.bt-s){background:#ffb81f;border-color:#ffb81f;color:#24102e}.bt-a>a:hover,.bt-a>button:hover{background:#ffe9b8}
+.bt-s{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:none;color:#5b4a69;cursor:pointer;display:grid;place-items:center}.bt-s[aria-pressed=true] .off,.bt-s[aria-pressed=false] .on{display:none}.bt-s[aria-pressed=true]{color:#1d5fd0}
+.rb{position:relative;display:block;aspect-ratio:449/617}.rb i,.rb .te{position:absolute;display:block}.rb i{background-repeat:no-repeat}
+.rb .te{left:2.67%;top:0;width:94.66%;height:61.59%;transform-origin:50% 88%}.rb .tb{inset:0;background-image:url(../img/o/rob-tete.webp);background-size:100% 100%}.rob3 .rb .tb{background-size:700% 300%}
+.rb .co{left:22.72%;top:46.19%;width:54.57%;height:53.81%;background-image:url(../img/o/rob-corps.webp);background-size:400% 100%;transform-origin:50% 100%}
+.rb .mg,.rb .md{width:40.09%;height:29.17%;top:56.4%;background-image:url(../img/o/rob-ma.webp);background-size:100% 100%}.rb .mg{left:-4.6%}.rb .md{left:64.5%}
+.rb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.rb ellipse{fill:#ffc02e}.rb .re{fill:#fff3cf}.rb .ar path,.rb .bs{fill:none;stroke:#ffc02e;stroke-width:13;stroke-linecap:round}.rb .bs{stroke:#fff4e2;stroke-width:8}.rb .bo{fill:#fff4e2;display:none;transform-box:fill-box;transform-origin:50% 50%}.rb .ar{display:none}.rb .oe{transform-box:fill-box;transform-origin:50% 50%}
+.rb.cl .oe{transform:scaleY(.08)}.rb.parle .bs{display:none}.rb.parle .bo{display:block;animation:rb-p .19s ease-in-out infinite alternate}
+.rb[data-h=joie] .ar,.rb[data-h=coeur] .ar{display:block}.rb[data-h=joie] .ye,.rb[data-h=coeur] .ye{display:none}.rb[data-h=wow] .oe{transform:scale(1.22)}.rb[data-h=wow]:not(.parle) .bs{display:none}.rb[data-h=wow]:not(.parle) .bo{display:block}
+.rb[data-h=clin] .ar{display:block}.rb[data-h=clin] .ar :not(.dr),.rb[data-h=clin] .oe.dr{display:none}
+.rb .mg{animation:rb-m 3.4s ease-in-out infinite}.rb .md{animation:rb-m 3.4s -1.7s ease-in-out infinite}.rb .co{animation:rb-r 3.4s ease-in-out infinite}
+.rb.coucou .md{animation:rb-w 1.9s ease-in-out}.rb.saute{animation:rb-j .75s cubic-bezier(.3,.7,.4,1)}.rb.danse{animation:rb-dz 2.3s ease-in-out}.rb.danse .mg{animation:rb-hg .46s ease-in-out infinite alternate}.rb.danse .md{animation:rb-hd .46s ease-in-out infinite alternate-reverse}
+.rb.mog .mg,.rb.mod .md{background-image:url(../img/o/rob-doi.webp);animation:rb-pt .8s ease-in-out infinite alternate}.rb.mod .md{scale:-1 1;--s:-1}
+@keyframes rb-p{from{transform:scaleY(.35)}to{transform:scaleY(1.15)}}
+@keyframes rb-m{50%{transform:translateY(-6%) rotate(5deg)}}
+@keyframes rb-r{50%{transform:scale(1.012,.985)}}
+@keyframes rb-w{0%,100%{transform:none}14%,38%,62%{transform:translate(12%,-92%) rotate(24deg)}26%,50%,76%{transform:translate(2%,-96%) rotate(-20deg)}}
+@keyframes rb-hg{from{transform:translate(-6%,-60%) rotate(-20deg)}to{transform:translate(-14%,-105%) rotate(12deg)}}
+@keyframes rb-hd{from{transform:translate(6%,-60%) rotate(20deg)}to{transform:translate(14%,-105%) rotate(-12deg)}}
+@keyframes rb-pt{from{transform:rotate(calc(var(--an,0deg)*var(--s,1)))}to{transform:rotate(calc(var(--an,0deg)*var(--s,1))) translateY(-16%)}}
+@keyframes rb-j{0%,100%{transform:none}14%{transform:scale(1.08,.9)}48%{transform:translateY(-17%) scale(.96,1.05)}78%{transform:scale(1.06,.93)}}
+@keyframes rb-dz{0%,100%{transform:none}12%,37%,62%,87%{transform:translate(-5%,-5%) rotate(-7deg)}25%,50%,75%{transform:translate(5%,-5%) rotate(7deg)}}
 @media(prefers-reduced-motion:reduce){.rb *,.rb{animation:none!important}}
+/* accueil : la bulle répond à la porte survolée */
+.robo .rb{pointer-events:auto;cursor:pointer}.robo h1{transition:color .15s}.robo h1 .dt{position:absolute;inset:0;padding:inherit;color:#24102e;font-size:.56em;line-height:1.18;display:flex;flex-direction:column;justify-content:center;opacity:0;transition:opacity .15s}.robo h1.dit{color:#0000}.robo h1.dit>small{color:#0000}.robo h1.dit .dt{opacity:1}.robo h1 .dt small{color:#5b4a69;font-size:.75em;margin-bottom:3px}
+@media(max-width:820px){.robo h1 .dt{font-size:.72em}.robo h1 .dt small{font-size:.8em}}

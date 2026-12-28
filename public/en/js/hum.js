@@ -14,8 +14,8 @@ document.querySelectorAll('canvas[data-fx]').forEach(cv=>{const x=cv.getContext(
 // lettres (enfants) et lignes (entreprises)
 const k=document.querySelector('.k h1');if(k&&!calme){const s=k.textContent;let i=0;k.setAttribute('aria-label',s);k.innerHTML=s.split(' ').map(w=>'<span class="w" aria-hidden="true">'+[...w].map(c=>`<span class="l" style="--i:${i++}">${c}</span>`).join('')+'</span>').join(' ')}
 // ouverture
-const P=document.querySelector('.pans');if(P){const r=document.querySelector('.robo .rb'),L=[...P.querySelectorAll('.pte')];
- L.forEach((a,i)=>{a.addEventListener('pointerenter',()=>{if(!calme)r.style.transform=`rotate(${(i-1)*14}deg) scale(1.08)`});a.addEventListener('click',e=>{if(calme||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(P.classList.contains('va'))return;a.classList.add('ok');P.classList.add('va');setTimeout(()=>{location.href=a.getAttribute('href')},760)})});
- P.addEventListener('pointerleave',()=>r.style.transform='');addEventListener('pageshow',()=>{P.classList.remove('va');L.forEach(a=>a.classList.remove('ok'))})}
+const P=document.querySelector('.pans');if(P){const L=[...P.querySelectorAll('.pte')];
+ L.forEach((a,i)=>{a.addEventListener('click',e=>{if(calme||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(P.classList.contains('va'))return;a.classList.add('ok');P.classList.add('va');setTimeout(()=>{location.href=a.getAttribute('href')},760)})});
+ addEventListener('pageshow',()=>{P.classList.remove('va');L.forEach(a=>a.classList.remove('ok'))})}
 // liste d'attente du parcours
 document.querySelectorAll('[data-att]').forEach(b=>b.addEventListener('click',()=>{const a=document.createElement('a');a.href='https://wa.me/2290159037159?text='+encodeURIComponent('Hello Alex, please tell me when the online course “'+b.dataset.att+'” opens.');a.target='_blank';a.rel='noopener';a.click()}))}

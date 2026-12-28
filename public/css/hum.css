@@ -12,7 +12,7 @@
 @media(hover:hover){.pans:not(.va) .pte:hover,.pans:not(.va) .pte:focus-visible{flex-grow:1.5}.pte:hover::after,.pte:focus-visible::after{scale:1}.pte:hover img,.pte:focus-visible img{transform:scale(1.06)}}
 .pte:focus-visible{outline-offset:-8px}
 .robo{position:absolute;z-index:5;left:50%;top:clamp(14px,3svh,34px);translate:-50% 0;display:flex;align-items:center;gap:6px;pointer-events:none;transition:opacity .35s,transform .5s;width:max-content;max-width:calc(100vw - 24px)}
-.robo .rb{flex:none;width:clamp(96px,11.5vw,176px);filter:drop-shadow(0 14px 18px #0006);animation:flotte 3.2s ease-in-out infinite;transition:transform .5s cubic-bezier(.2,.9,.2,1)}
+.robo .rb{flex:none;width:clamp(96px,11.5vw,176px);filter:drop-shadow(0 14px 18px #0006);}
 .robo h1{position:relative;background:#fff;color:var(--nuit);border-radius:30px;padding:18px 28px;font-size:clamp(1.5rem,3.1vw,2.9rem);line-height:1.02;box-shadow:0 18px 40px #0004}
 .robo h1::before{content:"";position:absolute;left:-13px;top:50%;border:13px solid transparent;border-right-color:#fff;border-left:0;translate:0 -50%}
 .robo h1 small{display:block;font-size:.42em;font-weight:600;letter-spacing:0;line-height:1.3;margin-bottom:6px;color:#5b4a69}
