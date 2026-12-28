@@ -10,13 +10,13 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"ba9d79efca8b2706067aed6892b4837c",
-19746,
+"d0ecd97ae4b2d283654202152d2e1c3a",
+20911,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"b6a17040bd9ed88fc6690ddff10d3d89",
-37074,
+"d2ff976ff7f9928b784dc5ac81256746",
+38564,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -60,8 +60,8 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"50762d44f36b189bc12524ad620dbc6d",
-18101,
+"2d2031589b8ec601d83a373b46b6326b",
+19376,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -90,8 +90,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/langue.css": [
-"68817003e0e8395b6c140d532baedc54",
-2002,
+"78659a9bdcbb6eb55e1e9eeeb7309903",
+3822,
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
@@ -105,8 +105,8 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"c64717b3cc1b521bc2c9e813545ca905",
-16374,
+"23c8263ffa194b4545ffcf8094469387",
+17450,
 "text/html; charset=utf-8"
 ],
 "/de/extraits/ki-im-beruf-leseprobe.pdf": [
@@ -140,13 +140,13 @@
 "image/webp"
 ],
 "/de/index.html": [
-"568e17437d948a5eee3e699e963f975e",
-14798,
+"a2832cac8cc0c0735538d033b55fde4e",
+15690,
 "text/html; charset=utf-8"
 ],
 "/de/js/commande.js": [
-"e76fc9c9ef0cb15d55ea25da1fab66d6",
-5157,
+"2cfede60c92b74d97397940175dab2ae",
+10431,
 "text/javascript; charset=utf-8"
 ],
 "/de/js/hum.js": [
@@ -155,18 +155,23 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"107f6ae16cbc52bf9ddbf22c674b96b4",
-19851,
+"b7e9e1079d1616665daadc798280b1f3",
+20747,
+"text/html; charset=utf-8"
+],
+"/de/shop.html": [
+"e7af8914c68aecb3aab6807a26035d04",
+23885,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"e9e0974de8788af75f9e98e11d6f46e1",
-16918,
+"60d5141020b48565dc5cc74c56a9a6d3",
+18880,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"d4269c2811d8b31efdc6438555586270",
-15954,
+"af4f29b4fa49aef1d2ce40d7cea9245b",
+17020,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
@@ -310,18 +315,18 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"4a1f1ae4b72fe1f71cc7c5a72ad0d55c",
-14330,
+"96c4f62cb7ce3c626f4d40723468ac31",
+15216,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
-"515d4c77af1cdfa956988e27a6598143",
-13338,
+"4fe6ae6332badbb7439711cc988706a6",
+20011,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/commande.js": [
-"527759508bd7bc291a6de1e901298985",
-5023,
+"2cfede60c92b74d97397940175dab2ae",
+10431,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/hum.js": [
@@ -330,23 +335,28 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"4452847d1271767d0a82a1f7abed229e",
-18923,
+"ab78840b954d94fef8617edbf824018a",
+19814,
+"text/html; charset=utf-8"
+],
+"/en/shop.html": [
+"75079ba902fed1061a890d4acc6f12e0",
+22874,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"76a5ff6a50860583c6ccf49f137e91ac",
-16354,
+"18014fb63847f41411abb77695a89ea5",
+18286,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"281314b8a2f00de678e5926b30612138",
-20119,
+"fe7c24761e849b18bd515bc02037a7ce",
+21266,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"28a2a9860a2c5965ea8c7815dc7cb8e5",
-17253,
+"34f26f10c92d969132cda24158de2f7e",
+19472,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -395,38 +405,38 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"d6ff7f35370517bf20c978a758dd54a3",
-10191,
+"0ab96ea6c31d40fd646a3ec1aea81c51",
+11475,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"8474b26011868e258e1fa84d8b6dfb40",
-10093,
+"9281040762a09b0f705c9363de2c6dcd",
+11377,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"591a2693bb797bdc463f06414e59a31e",
-10623,
+"980edfbdbebc1918c54f9805732c27bd",
+11907,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"33330d9fa3cde196f6e1fa3cfc54d987",
-11092,
+"194aa095f1b662716e13cddd66eaf78a",
+12376,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"9ee952fa1459f0d76560ed15a32f0ed1",
-10248,
+"2ac4ad6ae21d2ba300f01faaa7fdcc4d",
+11532,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"9256ff10553859d474eb75b158d6e33c",
-9696,
+"765478345fc96c8603bf76a9e9152616",
+10980,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"d872deac49e78b5ffad43504a0394965",
-8119,
+"0e9dfefb8e6b5c3029dce919cf8b5246",
+9248,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -810,23 +820,28 @@
 "image/webp"
 ],
 "/index.html": [
-"c4e286721a6f0bb788ce58c86a7fadd2",
-19032,
+"ad6dba043236eddfdeca1a4a24e6ed8b",
+20161,
 "text/html; charset=utf-8"
 ],
+"/js/base.js": [
+"18a4ed8992316ff4d31f0bb07cfefb28",
+2591,
+"text/javascript; charset=utf-8"
+],
 "/js/bot.js": [
-"7cb067df17781658a00e31171cb617de",
-16189,
+"c668d83c8fc42756c7503817463c2872",
+24077,
 "text/javascript; charset=utf-8"
 ],
 "/js/boutique.js": [
-"153c1199f5fe86831fdf9f94edaa5d87",
-919,
+"ec14055b769e50a1ee4d5bce423558ba",
+1152,
 "text/javascript; charset=utf-8"
 ],
 "/js/commande.js": [
-"53e2dbe93848397c612195cdd1880b7f",
-5520,
+"2cfede60c92b74d97397940175dab2ae",
+10431,
 "text/javascript; charset=utf-8"
 ],
 "/js/devise.js": [
@@ -840,8 +855,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/langue.js": [
-"b14e467c450c8459ac1728e851be9f37",
-2357,
+"1a8cb02f1ecf061facacfdf2891d0201",
+2516,
 "text/javascript; charset=utf-8"
 ],
 "/js/mesure.js": [
@@ -850,18 +865,18 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/robot.js": [
-"c9ff264bfee49e256d20878164c00dc9",
-23481,
+"5018b6e4ce6c868c720a5da69bd3411e",
+26016,
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"0ab9c0777dbbdb7a6cffe5ff7ed16589",
-7534,
+"9ba52d55c71ea466300fb2ee016b6f81",
+9064,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"a88a813072a73a7d960133487e74839f",
-17620,
+"cc215e7e91354d3083be0008650126d1",
+18941,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
@@ -870,8 +885,8 @@
 "text/plain; charset=utf-8"
 ],
 "/sitemap.xml": [
-"f2f97ad7cbfba00833a98519f8515e54",
-13067,
+"24ebd7d7f407ba88bcc9f0586c498a09",
+14310,
 "application/xml; charset=utf-8"
 ]
 }
