@@ -15,3 +15,4 @@ nav .u .pl{display:none}@media(min-width:1240px){nav .u .pl{display:inline}nav .
 .bt-n{padding:0 14px 8px;background:#fff;color:#5b4a69;font-size:.86rem;line-height:1.35}
 .bt-r{transition:opacity .2s,visibility .2s}.bot{transition:transform .28s cubic-bezier(.2,.9,.2,1)}.bot.cache .bt-r{opacity:0;visibility:hidden}@media(prefers-reduced-motion:reduce){.bot,.bt-r{transition:none}}
 [hidden]{display:none!important}.jeu #jn{margin-top:18px;width:100%}
+nav .u a{white-space:nowrap}@media(min-width:1240px) and (max-width:1420px){nav:has(.pl){gap:18px}nav:has(.pl) .u{gap:2px}nav:has(.pl) .u a{padding-inline:10px}}
