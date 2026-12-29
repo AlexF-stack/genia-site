@@ -1,7 +1,7 @@
 {
 "/404.html": [
-"e4909844cd8ae842eb91453fa20bf102",
-44514,
+"0fab16f61b8383bf8b9fe1e5a905c76b",
+58528,
 "text/html; charset=utf-8"
 ],
 "/7c1e9f4b2a5d4e08b3c6a19d5f7e2b40.txt": [
@@ -10,13 +10,18 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"7bab175175c4cb31ebde67c94342b3fe",
-83186,
+"db33ccc3e5417b885cb587150a6642bc",
+97273,
+"text/html; charset=utf-8"
+],
+"/apprendre.html": [
+"8db18a0144cc5ac5768152228c5392b4",
+90214,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"79d0bb19e2047aeb5fe5ec5ebd8506a6",
-105588,
+"4ed64f0508469536ae8768c048bf4104",
+119675,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -60,8 +65,13 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"5ef9e11ec6660b14cce8388391192e00",
-80306,
+"61f0b3a0c164545f6884e185e30facff",
+94393,
+"text/html; charset=utf-8"
+],
+"/creer.html": [
+"01c863866cfc8ba6cae2def6a385ef18",
+78516,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -104,6 +114,11 @@
 4053,
 "text/css; charset=utf-8"
 ],
+"/css/mondes.css": [
+"e2c5da5035381a8dc981878b8deb63d5",
+14218,
+"text/css; charset=utf-8"
+],
 "/css/photo.css": [
 "67419401b937477a38664e65f785944e",
 8126,
@@ -115,8 +130,18 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"41afebe93fa0881e8e82a9650716ac43",
-63164,
+"cb5f5302a01d23152286ac601efe007f",
+77320,
+"text/html; charset=utf-8"
+],
+"/de/create.html": [
+"dd0b5bb96ab64c65807dc683e92823ef",
+71598,
+"text/html; charset=utf-8"
+],
+"/de/equip.html": [
+"13ab326b03d795d1986374a98efddc00",
+73961,
 "text/html; charset=utf-8"
 ],
 "/de/extraits/ki-im-beruf-leseprobe.pdf": [
@@ -160,8 +185,8 @@
 "image/webp"
 ],
 "/de/index.html": [
-"ac8054bc5fe0edffb31b4861b15ae82e",
-62104,
+"0984da05252062c24f03bafc09f256aa",
+71769,
 "text/html; charset=utf-8"
 ],
 "/de/js/commande.js": [
@@ -175,23 +200,38 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"a513762559f847e49d859bbe6fae1d7c",
-67320,
+"40e2c69a6c7546d5d80ba3a86a7472aa",
+81476,
+"text/html; charset=utf-8"
+],
+"/de/learn.html": [
+"8a5a8b6d5fa17230e1c59cda93793184",
+76383,
 "text/html; charset=utf-8"
 ],
 "/de/shop.html": [
-"98904248b539f9f14b619fc226de5b65",
-80557,
+"60e381d2ad88ab9cfc94feac8d9fd1b0",
+94713,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"840f48b3b194f2a8d9e2cabdf942f9af",
-64357,
+"1038d7ef8d55483fbf9479c066b6f370",
+78513,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"4dade95eeb6ea071cf698a2582255ceb",
-62723,
+"7bd9cdcb474007f314b6cc0f99aed218",
+76863,
+"text/html; charset=utf-8"
+],
+"/en/create.html": [
+"3597ba753e1cbd866032ef2fe06daa24",
+71190,
+"text/html; charset=utf-8"
+],
+"/en/equip.html": [
+"def30dc0e4815d717b78e065d838475e",
+73470,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
@@ -375,13 +415,13 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"907491811382fb2033877a13c307ecbc",
-61629,
+"ecad6cffbbbfa30cc699b62552131636",
+71548,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
-"3076bc55c481e58108068e5bdf80f5bf",
-19928,
+"6ce5349831d15c960ba4379ec8e847ba",
+19965,
 "text/javascript; charset=utf-8"
 ],
 "/en/js/commande.js": [
@@ -395,28 +435,38 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"5da6d7e295287a26d3c076eb4624f8fb",
-66379,
+"a57fc056743e46b660c45e352f32f3e4",
+80519,
+"text/html; charset=utf-8"
+],
+"/en/learn.html": [
+"2c5282c098254007e1e366588e014019",
+75886,
 "text/html; charset=utf-8"
 ],
 "/en/shop.html": [
-"67302b50b24a4bde145e8974ece9522a",
-79347,
+"6a4208ed0f327fd8010f95e01a3818a6",
+93487,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"26e31143c2cfcf9ac63031ce3a16745c",
-63763,
+"22d4e20409f1660c618192294cb66c6a",
+77903,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"0dfc8ea10fe7490723c3754060f887f4",
-73757,
+"0736484b1ea739c46602aaf8b2acb372",
+87844,
+"text/html; charset=utf-8"
+],
+"/equiper.html": [
+"74a00b9667d4ecd977259f9b4a3b6a13",
+80802,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"d76e4abb7520daf7aeee8ed2ece4ba50",
-68363,
+"a6bc8b6bcc6b698f5d8e55db4cf7dfd7",
+82450,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -475,43 +525,43 @@
 "font/woff2"
 ],
 "/gestion.html": [
-"94ad8e15ffd12b2800cc8a9ca97469d2",
-77720,
+"9f993cf5a7739def8d5815f2aa7a4d8b",
+91807,
 "text/html; charset=utf-8"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"ff63cece6a041f393b62a78b43d1ddb5",
-58619,
+"27260052cbc47776cf978bfaa3a1d828",
+72706,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"10cfc2eef9ce8811c97f23ef24de186d",
-58516,
+"f4aa3ab306e2ae24777d84748ade7bb1",
+72603,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"97791f53625fc1807dbf00513c23f69b",
-59051,
+"5fb1beb7da69e252e9906369fbf42193",
+73138,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"1130d0e3e7a1459496b0d2a5668b35b4",
-59520,
+"f7e4153d21863b40ee60014cdb06df7d",
+73607,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"b86a9d18b8f6fe34453433eff7ce4233",
-58685,
+"f415e6dc27c6581582bac441f98162d7",
+72772,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"50af675e5ff9cc0b8d6a4255cf792f0f",
-58133,
+"7f72c65133a37d496d5bdb988c3e765b",
+72220,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"d91fe0a3b99bb10144f6d64d57c35a71",
-56039,
+"53ea6334887a7e6d4a1a7ecd31044696",
+70126,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -959,6 +1009,46 @@
 14859,
 "image/svg+xml; charset=utf-8"
 ],
+"/img/m/apprendre-m.webp": [
+"f30e88aff242e81840911f4794999595",
+18628,
+"image/webp"
+],
+"/img/m/apprendre.webp": [
+"acd4cf6c8810818c3630c151e20ae86e",
+24152,
+"image/webp"
+],
+"/img/m/creer-l.webp": [
+"99e3fb9fac0359c84a5ecda39547eaa0",
+29622,
+"image/webp"
+],
+"/img/m/creer-m.webp": [
+"1f72ca28d194a5b3751c5ca7e37e4471",
+18690,
+"image/webp"
+],
+"/img/m/creer.webp": [
+"7cbe0582f98c0d77cd598ea5ef67599a",
+24330,
+"image/webp"
+],
+"/img/m/equiper-l.webp": [
+"e8832ef8c27dc64ae01a486c8d2846e0",
+27120,
+"image/webp"
+],
+"/img/m/equiper-m.webp": [
+"1f817259478cc87278c8669d3d923ebf",
+15526,
+"image/webp"
+],
+"/img/m/equiper.webp": [
+"8da5654c21013b1fcfa50c0e9ef5685a",
+20708,
+"image/webp"
+],
 "/img/o/barres.webp": [
 "91bf6ef1e2b107321f840658c4d2cbce",
 23414,
@@ -1024,9 +1114,19 @@
 63778,
 "image/jpeg"
 ],
+"/img/partage-creer.jpg": [
+"2d1d83ce9593f8318020754d71826719",
+71085,
+"image/jpeg"
+],
 "/img/partage-enfants.jpg": [
 "6e4300f3479b6f80ae10329b30b3e607",
 63166,
+"image/jpeg"
+],
+"/img/partage-equiper.jpg": [
+"b6181ac08ecae16bfaaeb6c6e6925c4c",
+62900,
 "image/jpeg"
 ],
 "/img/partage-etudiants.jpg": [
@@ -1037,6 +1137,11 @@
 "/img/partage-gestion.jpg": [
 "df003a861565430df49f349895c77d37",
 79677,
+"image/jpeg"
+],
+"/img/partage-mondes.jpg": [
+"a6bcb4696801c5756875d4b50915f6a0",
+69624,
 "image/jpeg"
 ],
 "/img/partage-pro.jpg": [
@@ -1075,8 +1180,8 @@
 "image/webp"
 ],
 "/index.html": [
-"03d181b1fddfbbe3c1643f87f12d24ad",
-76051,
+"664dd5bf8d1379e0071a6fa07bb80ca0",
+78621,
 "text/html; charset=utf-8"
 ],
 "/js/base.js": [
@@ -1085,8 +1190,8 @@
 "text/javascript; charset=utf-8"
 ],
 "/js/bot.js": [
-"6a6fbfce1f970fa1a9a0ed4e11ae8cf6",
-25612,
+"25b9ef42313875bcf3e1cc45f09083e4",
+25652,
 "text/javascript; charset=utf-8"
 ],
 "/js/boutique.js": [
@@ -1119,19 +1224,24 @@
 1584,
 "text/javascript; charset=utf-8"
 ],
+"/js/mondes.js": [
+"c8fb3fab6758101bcdcac7ccf22c8d4f",
+3404,
+"text/javascript; charset=utf-8"
+],
 "/js/robot.js": [
 "c43e4618f1e9cd429e9a93e044662011",
 27224,
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"c3ea6bb1e4f0ef33184a17709c553009",
-55944,
+"715d47c67d73471857a75dabb091d7a6",
+70031,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"7f3928ec66ea705c2c34ab1136b2bd22",
-75790,
+"c5c4986952533d90bb3403cf8f1c41d6",
+89877,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
@@ -1140,8 +1250,8 @@
 "text/plain; charset=utf-8"
 ],
 "/sitemap.xml": [
-"5f7c3309eb875d4d0f2cc7bdf5d724a8",
-15857,
+"132aafdf10d47c17d7e04eb66d5c1978",
+16729,
 "application/xml; charset=utf-8"
 ]
 }
