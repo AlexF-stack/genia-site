@@ -74,3 +74,5 @@ html[lang=de] .mh h1,html[lang=de] .mds-equiper h2,.art span,.rp b{hyphens:auto;
 @media(max-width:1100px) and (min-width:821px){.art{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:360px){.mo strong,html[lang=de] .mo strong{font-size:1.62rem}.mo .lb{padding-left:16px}.mo .lb>span{font-size:.94rem}html[lang=de] .mh h1{font-size:2rem}}
 nav .mnu div p{margin:10px 14px 2px!important;min-height:0!important;line-height:1.2}nav:has(.lgs[open]){z-index:95}
+/* fenêtres presque carrées, tablettes : le texte au-dessus, l'image dessous */
+@media(min-width:821px) and (max-aspect-ratio:13/10){.mh{align-items:flex-start;padding-top:clamp(40px,7svh,80px)}.mh>div{width:min(100%,860px)}.mh picture{top:auto;height:66%}.mh img{object-position:100% 100%;-webkit-mask:linear-gradient(#0000,#000 22%);mask:linear-gradient(#0000,#000 22%)}.mh p{max-width:52ch}}

@@ -1,7 +1,7 @@
 {
 "/404.html": [
-"0fab16f61b8383bf8b9fe1e5a905c76b",
-58528,
+"53c297f8464e2acc13ff9c6f9d3e8ca1",
+58842,
 "text/html; charset=utf-8"
 ],
 "/7c1e9f4b2a5d4e08b3c6a19d5f7e2b40.txt": [
@@ -10,18 +10,18 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"db33ccc3e5417b885cb587150a6642bc",
-97273,
+"295650e631958b9e85248d7bca83da6d",
+97587,
 "text/html; charset=utf-8"
 ],
 "/apprendre.html": [
-"8db18a0144cc5ac5768152228c5392b4",
-90214,
+"3165fb92033d90bcd73959771cd9b11c",
+90528,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
-"4ed64f0508469536ae8768c048bf4104",
-119675,
+"f5da71e4a29037d444cdc3a7befeebff",
+119989,
 "text/html; charset=utf-8"
 ],
 "/carnet/carnet.css": [
@@ -65,13 +65,13 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"61f0b3a0c164545f6884e185e30facff",
-94393,
+"fa45d2149073740a8212428cbb08579f",
+94707,
 "text/html; charset=utf-8"
 ],
 "/creer.html": [
-"01c863866cfc8ba6cae2def6a385ef18",
-78516,
+"4718ab34343ea10b49ce3199495606eb",
+78830,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -115,8 +115,8 @@
 "text/css; charset=utf-8"
 ],
 "/css/mondes.css": [
-"e2c5da5035381a8dc981878b8deb63d5",
-14218,
+"867b8d832dbaa7cbdec2f00497a5f303",
+14615,
 "text/css; charset=utf-8"
 ],
 "/css/photo.css": [
@@ -130,18 +130,18 @@
 "text/css; charset=utf-8"
 ],
 "/de/business.html": [
-"cb5f5302a01d23152286ac601efe007f",
-77320,
+"c0705f8cda304a768f0628c449763b13",
+77634,
 "text/html; charset=utf-8"
 ],
 "/de/create.html": [
-"dd0b5bb96ab64c65807dc683e92823ef",
-71598,
+"6ba2643a4e7dd4ac2d17d5d22bbbe555",
+71912,
 "text/html; charset=utf-8"
 ],
 "/de/equip.html": [
-"13ab326b03d795d1986374a98efddc00",
-73961,
+"48aa5634c19b4a9fa18c0502d2541f5a",
+74275,
 "text/html; charset=utf-8"
 ],
 "/de/extraits/ki-im-beruf-leseprobe.pdf": [
@@ -185,8 +185,8 @@
 "image/webp"
 ],
 "/de/index.html": [
-"0984da05252062c24f03bafc09f256aa",
-71769,
+"2dbba0219453359c9e6f3d2f533c48c6",
+72083,
 "text/html; charset=utf-8"
 ],
 "/de/js/commande.js": [
@@ -200,38 +200,38 @@
 "text/javascript; charset=utf-8"
 ],
 "/de/kids.html": [
-"40e2c69a6c7546d5d80ba3a86a7472aa",
-81476,
+"0024dc3e640fc98f0031162a12a019b5",
+81790,
 "text/html; charset=utf-8"
 ],
 "/de/learn.html": [
-"8a5a8b6d5fa17230e1c59cda93793184",
-76383,
+"d45712da1591a0de55ae68364ed4bcfc",
+76697,
 "text/html; charset=utf-8"
 ],
 "/de/shop.html": [
-"60e381d2ad88ab9cfc94feac8d9fd1b0",
-94713,
+"6602ccfd7d18aa044c9c63effcca08d3",
+95027,
 "text/html; charset=utf-8"
 ],
 "/de/students.html": [
-"1038d7ef8d55483fbf9479c066b6f370",
-78513,
+"04f1753dbdd6248a0e8543ad671638b0",
+78827,
 "text/html; charset=utf-8"
 ],
 "/en/business.html": [
-"7bd9cdcb474007f314b6cc0f99aed218",
-76863,
+"0442aafbc5c7ccd19ee4d0bf5432f0d1",
+77177,
 "text/html; charset=utf-8"
 ],
 "/en/create.html": [
-"3597ba753e1cbd866032ef2fe06daa24",
-71190,
+"c6859580a6344d38cbc15a511c0d9d5f",
+71504,
 "text/html; charset=utf-8"
 ],
 "/en/equip.html": [
-"def30dc0e4815d717b78e065d838475e",
-73470,
+"695a5e39bbdf15d2e229e3dbb9550c7e",
+73784,
 "text/html; charset=utf-8"
 ],
 "/en/extraits/master-ai-business.pdf": [
@@ -415,8 +415,8 @@
 "image/jpeg"
 ],
 "/en/index.html": [
-"ecad6cffbbbfa30cc699b62552131636",
-71548,
+"13a20b357d26b2d03965009754fbc40b",
+71862,
 "text/html; charset=utf-8"
 ],
 "/en/js/bot.js": [
@@ -435,38 +435,38 @@
 "text/javascript; charset=utf-8"
 ],
 "/en/kids.html": [
-"a57fc056743e46b660c45e352f32f3e4",
-80519,
+"306a6e3a88473577ccb4d25ec5da7c67",
+80833,
 "text/html; charset=utf-8"
 ],
 "/en/learn.html": [
-"2c5282c098254007e1e366588e014019",
-75886,
+"ae869bfc4cbb1a0f86abfd5cf4f127f0",
+76200,
 "text/html; charset=utf-8"
 ],
 "/en/shop.html": [
-"6a4208ed0f327fd8010f95e01a3818a6",
-93487,
+"1d66a7e42a15b4bc235c701a73f972de",
+93801,
 "text/html; charset=utf-8"
 ],
 "/en/students.html": [
-"22d4e20409f1660c618192294cb66c6a",
-77903,
+"542c0aa9ee665fb0068643edab829703",
+78217,
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"0736484b1ea739c46602aaf8b2acb372",
-87844,
+"2d298634c45b51998d808250736c2f85",
+88158,
 "text/html; charset=utf-8"
 ],
 "/equiper.html": [
-"74a00b9667d4ecd977259f9b4a3b6a13",
-80802,
+"b3af9b2457db6bea2f29260a5992b90a",
+81116,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"a6bc8b6bcc6b698f5d8e55db4cf7dfd7",
-82450,
+"5de031a933273224ee9b2f46f110a946",
+82764,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -525,43 +525,43 @@
 "font/woff2"
 ],
 "/gestion.html": [
-"9f993cf5a7739def8d5815f2aa7a4d8b",
-91807,
+"835d75cb20463c4c8108271b1d9002da",
+92121,
 "text/html; charset=utf-8"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"27260052cbc47776cf978bfaa3a1d828",
-72706,
+"f6516a572f669ec630596ab0094d6782",
+73020,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"f4aa3ab306e2ae24777d84748ade7bb1",
-72603,
+"ac318958910ec01abcd9347bdd4bd2ba",
+72917,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"5fb1beb7da69e252e9906369fbf42193",
-73138,
+"604213dac7fef4d24045efd350d72c41",
+73452,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"f7e4153d21863b40ee60014cdb06df7d",
-73607,
+"fd46a306c40a11da333f4c222f01e6c4",
+73921,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"f415e6dc27c6581582bac441f98162d7",
-72772,
+"68dc88bd86a06dfdd9d7212a2200937c",
+73086,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"7f72c65133a37d496d5bdb988c3e765b",
-72220,
+"b10efffdb7309d2fa801b844df2a1433",
+72534,
 "text/html; charset=utf-8"
 ],
 "/guides.html": [
-"53ea6334887a7e6d4a1a7ecd31044696",
-70126,
+"bac4e4137366e465e236fca0a50e0768",
+70440,
 "text/html; charset=utf-8"
 ],
 "/img/alex-c.webp": [
@@ -1180,8 +1180,8 @@
 "image/webp"
 ],
 "/index.html": [
-"664dd5bf8d1379e0071a6fa07bb80ca0",
-78621,
+"f83d360fec364e76875f0f90e9b21f49",
+78935,
 "text/html; charset=utf-8"
 ],
 "/js/base.js": [
@@ -1235,13 +1235,13 @@
 "text/javascript; charset=utf-8"
 ],
 "/mentions.html": [
-"715d47c67d73471857a75dabb091d7a6",
-70031,
+"7dfa581420a3e8ec0393fc451fea1a66",
+70345,
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"c5c4986952533d90bb3403cf8f1c41d6",
-89877,
+"8a6250afa2a2eb1cb2bf5e9b4e1ef80e",
+90191,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
