@@ -1,13 +1,13 @@
 // Site GenIA sur Cloudflare : pages statiques, paiement, livraison des fichiers et assistant.
 // Produit par fusion de api/*.js. Réglages secrets : FEDAPAY_SECRET_KEY, ou KKIAPAY_PUBLIC_KEY, KKIAPAY_PRIVATE_KEY et KKIAPAY_SECRET_KEY.
-const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, agent: 10000, vente: 7500, visuel: 7500, entreprise: 50000, securite: 50000 };
+const PRIX = { junior: 2000, college: 3500, etudiant: 5000, pro: 10000, compta: 10000, rh: 10000, agent: 10000, vente: 7500, visuel: 7500, entreprise: 50000, securite: 50000 };
 const NOMS_EN = { junior: 'Junior', college: 'Teens', etudiant: 'Students', pro: 'Business' };
 const NOMS = { junior: 'Junior', college: 'College et lycee', etudiant: 'Etudiants', pro: 'Pro et entreprises' };
-const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', visuel: 'Arrete le pouce.pdf', affiches: 'Bonus - Vingt affiches pretes a creer.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
+const AUTRES = { agent: 'Cree ton agent IA.pdf', vente: 'Ne perds plus un client.pdf', visuel: 'Arrete le pouce.pdf', compta: 'Fini la boite a chaussures.pdf', rh: 'Ou est le contrat.pdf', 'classeur-compta': 'Classeur - Fini la boite a chaussures.xlsx', 'classeur-rh': 'Classeur - Ou est le contrat.xlsx', affiches: 'Bonus - Vingt affiches pretes a creer.pdf', entreprise: 'Atelier - Cree ton entreprise d agents.html', securite: 'Atelier - Protege ton entreprise.html' };
 // E-books déjà traduits, par langue. Les autres sont livrés en anglais aux visiteurs de cette langue.
 const TRADUITS = { de: { pro: 'KI im Beruf' } };
-const PAGES = ['boutique', 'de/index', 'de/', 'de', 'de/kids', 'de/students', 'de/business', 'en', '', 'index', 'enfants', 'etudiants', 'pro', 'agents', 'commercants', 'en/index', 'en/', 'en/kids', 'en/students', 'en/business', 'en/shop', 'de/shop'];
-const FAITS = `Tu es l'assistant du site GenIA, qui vend sept e-books PDF et deux ateliers interactifs, pour apprendre à utiliser l'intelligence artificielle.
+const PAGES = ['boutique', 'de/index', 'de/', 'de', 'de/kids', 'de/students', 'de/business', 'en', '', 'index', 'enfants', 'etudiants', 'pro', 'agents', 'commercants', 'gestion', 'en/index', 'en/', 'en/kids', 'en/students', 'en/business', 'en/shop', 'de/shop'];
+const FAITS = `Tu es l'assistant du site GenIA, qui vend neuf e-books PDF et deux ateliers interactifs, pour apprendre à utiliser l'intelligence artificielle.
 Faits, les seuls que tu peux affirmer sur GenIA :
 - Junior, 8 à 11 ans, 2 000 F CFA (environ 3 € ou 3 $) : 12 activités avec un adulte, moitié sans écran.
 - Collège et lycée, 11 à 18 ans, 3 500 F CFA (environ 5 € ou 6 $) : 12 missions, révision, vérification, création.
@@ -16,12 +16,14 @@ Faits, les seuls que tu peux affirmer sur GenIA :
 - Le paiement est débité en francs CFA.
 - Crée ton agent IA, 10 000 F CFA : e-book de 41 pages, 14 missions, en français seulement.
 - Ne perds plus un client, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 42 pages pour les commerçants en ligne, WhatsApp, Facebook, relances, stock, coupures de connexion, avec un carnet de vente gratuit qui marche hors connexion. En français seulement.
+- Fini la boîte à chaussures, 10 000 F CFA (environ 15 € ou 16 $) : e-book de 41 pages, 15 chapitres, 16 consignes, la comptabilité et l'IA (papiers, saisie, contrôles, banque, caisse, trésorerie), avec un classeur Excel. En français seulement. Ne remplace pas un comptable.
+- Où est le contrat ?, 10 000 F CFA (environ 15 € ou 16 $) : e-book de 41 pages, 16 chapitres, 21 consignes, les ressources humaines et l'IA (dossiers, recrutement, congés, préparation de la paie, matériel), avec un classeur Excel. En français seulement. Ne remplace pas un juriste.
 - Arrête le pouce, 7 500 F CFA (environ 11 € ou 12 $) : e-book de 32 pages, 15 missions pour créer des affiches, des couvertures et de courtes vidéos avec l'IA, sans savoir dessiner. En français seulement.
 - Bonus : deux produits ou plus dans la même commande donnent droit au livret « Vingt affiches prêtes à créer », en français. Pour les e-books, c'est la seule offre.
 - Atelier « Crée ton entreprise d'agents », 50 000 F CFA (environ 76 € ou 82 $) : page interactive à télécharger, 7 étapes, en français seulement.
 - Atelier « Protège ton entreprise », 50 000 F CFA : page interactive à télécharger, 7 étapes, sécurité et arnaques, en français seulement.
-- Formations, en français, pas encore ouvertes : préinscription gratuite sur la page de chaque produit, ou sur la page boutique, rayon Formations, rien à payer avant l'ouverture. « Avec les cours » (cours en ligne à son rythme) puis « avec suivi » (cours, quatre séances Google Meet en petit groupe et corrections, un mois), en F CFA : Junior 25 000 puis 50 000 ; Collège et lycée 25 000 puis 50 000 ; Étudiants 50 000 puis 100 000 ; Pro 75 000 puis 150 000 ; Ne perds plus un client et Arrête le pouce 35 000 puis 70 000 chacun ; Crée ton agent IA 40 000 puis 120 000 ; Entreprise d'agents 150 000 puis 250 000 ; Protège ton entreprise 150 000 puis 300 000. « Construis ta plateforme IA », pour ceux qui ont les bases de Python (site 3D, IA, sécurité, mise en ligne) : e-book 75 000, avec les cours 250 000, avec suivi de deux mois et huit séances 500 000 ; l'e-book aussi est en préparation. Pour un mineur, un parent s'en occupe. Ne donne aucune date d'ouverture.
-- Former une équipe, formations avec suivi : huit personnes pour le prix de sept, soit 490 000 F CFA pour Ne perds plus un client ou Arrête le pouce, 840 000 pour Crée ton agent IA, 1 050 000 pour Pro, 1 750 000 pour Entreprise d'agents, 2 100 000 pour Protège ton entreprise, 3 500 000 pour Construis ta plateforme IA. Préinscription, pas encore ouvert.
+- Formations, en français, pas encore ouvertes : préinscription gratuite sur la page de chaque produit, ou sur la page boutique, rayon Formations, rien à payer avant l'ouverture. « Avec les cours » (cours en ligne à son rythme) puis « avec suivi » (cours, quatre séances Google Meet en petit groupe et corrections, un mois), en F CFA : Junior 25 000 puis 50 000 ; Collège et lycée 25 000 puis 50 000 ; Étudiants 50 000 puis 100 000 ; Pro 75 000 puis 150 000 ; Fini la boîte à chaussures et Où est le contrat ? 75 000 puis 150 000 chacun ; Ne perds plus un client et Arrête le pouce 35 000 puis 70 000 chacun ; Crée ton agent IA 40 000 puis 120 000 ; Entreprise d'agents 150 000 puis 250 000 ; Protège ton entreprise 150 000 puis 300 000. « Construis ta plateforme IA », pour ceux qui ont les bases de Python (site 3D, IA, sécurité, mise en ligne) : e-book 75 000, avec les cours 250 000, avec suivi de deux mois et huit séances 500 000 ; l'e-book aussi est en préparation. Pour un mineur, un parent s'en occupe. Ne donne aucune date d'ouverture.
+- Former une équipe, formations avec suivi : huit personnes pour le prix de sept, soit 490 000 F CFA pour Ne perds plus un client ou Arrête le pouce, 840 000 pour Crée ton agent IA, 1 050 000 pour Pro, pour la comptabilité ou pour les ressources humaines, 1 750 000 pour Entreprise d'agents, 2 100 000 pour Protège ton entreprise, 3 500 000 pour Construis ta plateforme IA. Préinscription, pas encore ouvert.
 - Services faits par Alex, sur devis avec délai, page boutique, rayon Services : agent IA pour une tâche 150 000 F CFA, entretien facultatif 25 000 par mois ; site jusqu'à 5 pages 200 000 ; boutique avec paiement 400 000 ; site avec 3D à partir de 600 000 ; une affiche 10 000, cinq affiches 40 000. Abonnements, nom de domaine et hébergement non compris.
 - Achat et téléchargement sur la page, section « achat ». Un extrait gratuit existe pour chaque e-book.
 - En anglais, seuls quatre e-books existent : Junior, Teens, Students et Business. Le reste, formations comprises, est en français. Le e-book Pro existe aussi en allemand.
@@ -103,15 +105,17 @@ async function livres(req, e, ctx) {
   catch (x) { console.error(x); return json({ erreur: 'service' }, 502); }
   if (!l.length) return json({ erreur: 'introuvable' }, 404);
   if (e.MESURES) ctx.waitUntil(noterVente(e, { ...vente, panier: l, montant: l.reduce((s, i) => s + PRIX[i], 0) }).catch((x) => console.error('vente non notée', x)));
+  const cl = ['compta', 'rh'].filter((i) => l.includes(i)).map((i) => 'classeur-' + i); // classeur Excel compris avec ces deux livres
   if (l.length > 1) l = [...l, 'affiches']; // livret offert à partir de deux produits
+  l = [...l, ...cl];
   if (!id) return json({ livres: l });
   if (!l.includes(id)) return json({ erreur: 'non-achete' }, 403);
-  const court = ref.split('-')[0].slice(0, 20), page = AUTRES[id]?.endsWith('.html');
+  const court = ref.split('-')[0].slice(0, 20), page = AUTRES[id]?.endsWith('.html'), xl = AUTRES[id]?.endsWith('.xlsx');
   // Les pages sont rangées en .txt : Cloudflare redirige les adresses en .html.
-  const r = await fichier(e, page ? id + '.txt' : (AUTRES[id] ? '' : tr ? lg + '-' : en ? 'en-' : '') + id + '.pdf');
+  const r = await fichier(e, page ? id + '.txt' : xl ? id + '.xlsx' : (AUTRES[id] ? '' : tr ? lg + '-' : en ? 'en-' : '') + id + '.pdf');
   if (!r.ok) { console.error('fichier absent : ' + id); return json({ erreur: 'service' }, 502); }
   const nom = (AUTRES[id] || (tr || (en ? 'Master AI - ' + NOMS_EN[id] : 'Maitrise l IA - ' + NOMS[id])) + '.pdf').replace(/\.(\w+)$/, ` - ${court}.$1`);
-  const h = { 'cache-control': 'no-store', 'content-type': page ? 'text/html; charset=utf-8' : 'application/pdf', 'content-disposition': `attachment; filename="${nom}"` };
+  const h = { 'cache-control': 'no-store', 'content-type': page ? 'text/html; charset=utf-8' : xl ? 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' : 'application/pdf', 'content-disposition': `attachment; filename="${nom}"` };
   return new Response(page ? (await r.text()).replace('<!--REF-->', ', référence ' + court) : r.body, { headers: h });
 }
 

@@ -1,5 +1,5 @@
 // Socle chargé en premier sur chaque page : le panier gardé entre les pages, et le contrôle des nombres saisis.
-{const LG=document.documentElement.lang.slice(0,2),PX=['junior','college','etudiant','pro','agent','vente','visuel','entreprise','securite'],J=864e5;let mem=[];
+{const LG=document.documentElement.lang.slice(0,2),PX=['junior','college','etudiant','pro','compta','rh','agent','vente','visuel','entreprise','securite'],J=864e5;let mem=[];
 const lire=()=>{let v=mem;try{const o=JSON.parse(localStorage.getItem('genia-panier')||'null');v=o&&Array.isArray(o.k)&&Date.now()-o.t<30*J?o.k:[]}catch{}return PX.filter(k=>v.includes(k))},
 mettre=l=>{mem=PX.filter(k=>l.includes(k));try{mem.length?localStorage.setItem('genia-panier',JSON.stringify({k:mem,t:Date.now()})):localStorage.removeItem('genia-panier')}catch{}badge()},
 M={fr:['Panier',n=>`Panier, ${n} produit${n>1?'s':''}`],en:['Basket',n=>`Basket, ${n} item${n>1?'s':''}`],de:['Warenkorb',n=>`Warenkorb, ${n} Produkt${n>1?'e':''}`]}[LG],

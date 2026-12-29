@@ -22,3 +22,5 @@ nav.rs{position:static;background:none;padding:0;display:flex;flex-wrap:wrap;gap
 .eqp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,90px);margin-top:clamp(44px,5vw,80px);padding-top:clamp(30px,4vw,56px);border-top:3px solid #fff4e2}.eqp h2{font-size:clamp(2rem,3.6vw,3.4rem)}.eqp .ch{max-width:40ch}.eqp dt{font-size:1.12rem}.eqp dd{font-size:1.3rem}
 @media(max-width:900px){.eqp{grid-template-columns:minmax(0,1fr)}}
 .eqp .b{margin-top:22px;display:inline-flex}
+
+.gr .nvx{margin:8px 0 14px;font-weight:500;line-height:1.5}
