@@ -10,8 +10,8 @@
 "text/plain; charset=utf-8"
 ],
 "/agents.html": [
-"2563522b6022d60fed911609b3bdb1ed",
-72990,
+"87d6ec7f69f2b5b52f2f0133d18a382b",
+82841,
 "text/html; charset=utf-8"
 ],
 "/boutique.html": [
@@ -60,8 +60,8 @@
 "text/html; charset=utf-8"
 ],
 "/commercants.html": [
-"cb75ec93b04b3ea0578834bbbf3ddf3c",
-72114,
+"3230a059e0eb8aa7c74507e7d5a2b0fb",
+79724,
 "text/html; charset=utf-8"
 ],
 "/css/agents.css": [
@@ -77,6 +77,11 @@
 "/css/boutique.css": [
 "4103e3a4af4e5760ad3607e7b80a24ff",
 5794,
+"text/css; charset=utf-8"
+],
+"/css/formules.css": [
+"983ac965fa5378e1891e3e7a78ddd185",
+1559,
 "text/css; charset=utf-8"
 ],
 "/css/guides.css": [
@@ -400,13 +405,13 @@
 "text/html; charset=utf-8"
 ],
 "/enfants.html": [
-"def80da096f3f52793ebcd76a3107590",
-67508,
+"bf2e2d46ae85fe62c02b887553b8e9e2",
+73456,
 "text/html; charset=utf-8"
 ],
 "/etudiants.html": [
-"44e812f3f381c599c5eb3a7a7088eb0a",
-64672,
+"6c9e42110dd37e71187c619b8eb8cebf",
+68062,
 "text/html; charset=utf-8"
 ],
 "/extraits/maitrise-l-ia-agent.pdf": [
@@ -455,32 +460,32 @@
 "font/woff2"
 ],
 "/guide-calculer-marge-boutique-en-ligne.html": [
-"2d85a58c6e02b9da697e267d9feb2998",
+"f3fd5e844f9bacaa6acb305f389e6ebc",
 58202,
 "text/html; charset=utf-8"
 ],
 "/guide-creer-agent-ia-sans-coder.html": [
-"c248699379dd0d33392014da835d0700",
+"7212a9931dc6460e61c623b7655555b9",
 58099,
 "text/html; charset=utf-8"
 ],
 "/guide-fausse-capture-mobile-money.html": [
-"2945a3be321b3c73d4640ef51a64bafc",
+"e17ad7cad78f7dcbfba5bb760a3f4928",
 58634,
 "text/html; charset=utf-8"
 ],
 "/guide-message-absence-whatsapp-business.html": [
-"32ec409accc5b87595dbf6543ddf4fdf",
+"140a3ca19b7c967866c5d6fe14b00992",
 59103,
 "text/html; charset=utf-8"
 ],
 "/guide-reviser-examen-avec-ia-sans-tricher.html": [
-"add2b7529241e80d55e2ffba2dda3cba",
+"f212b022731310c301ac3143f9d831ca",
 58268,
 "text/html; charset=utf-8"
 ],
 "/guide-voix-clonee-arnaque-reflexes.html": [
-"baaa1f82877079a78a08426e2ded8cc0",
+"7c47ac92b88ecf8160af24cab5ef5914",
 57716,
 "text/html; charset=utf-8"
 ],
@@ -1020,8 +1025,8 @@
 "text/html; charset=utf-8"
 ],
 "/pro.html": [
-"2190e06cbfeea91434b2a199ce2aeb00",
-70816,
+"dbc55bb14dde79b781de6ac62bcb289a",
+74334,
 "text/html; charset=utf-8"
 ],
 "/robots.txt": [
@@ -1030,7 +1035,7 @@
 "text/plain; charset=utf-8"
 ],
 "/sitemap.xml": [
-"7f6fc271cd13e56446efc0c951d131c7",
+"32da18a4bd7973b4ffb2c526a2b76225",
 14312,
 "application/xml; charset=utf-8"
 ]
