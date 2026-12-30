@@ -33,7 +33,7 @@
 .sc p{font-size:clamp(1.1rem,1.45vw,1.45rem);max-width:24em;margin:0 0 1.5em}
 .sc.r h2,.sc.r p{text-shadow:0 2px 24px #000a}.sc.m .b{background:#1b0a00;color:#fff}.sc.y>div{align-self:flex-start;padding-top:clamp(40px,9vh,110px)}
 .scs+.bnd{position:relative}
-@media(max-width:820px){.sc{flex-direction:column-reverse;align-items:stretch;justify-content:flex-end;min-height:520px}.sc>div,.sc.y>div{width:auto;padding:clamp(28px,6svh,56px) 20px 22px;align-self:auto}.sc picture{flex:1;min-height:0;position:relative}.sc img{object-position:50% 0}.sc.y img{object-position:50% 40%}.sc h2{font-size:clamp(2.7rem,13vw,4.2rem)}}
+@media(max-width:820px){.sc{flex-direction:column-reverse;align-items:stretch;justify-content:flex-end;min-height:520px}.sc>div,.sc.y>div{width:auto;padding:clamp(28px,6svh,56px) 20px 22px;align-self:auto}.sc picture{flex:1;min-height:0;position:relative}.sc img{object-position:50% 0}.sc.y img{object-position:50% 40%}.sc h2{font-size:clamp(2.7rem,13vw,4.2rem)}.sc.m{color:#24102e}}
 .sc.y .b{background:#2a1a00;color:#fff}
 
 /* portrait */

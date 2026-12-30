@@ -19,4 +19,4 @@ if($('.art')){const N=tx.art.map(()=>0),R=$$('.art li'),lie=()=>{const f=[];$('#
  E.addEventListener('click',e=>{if(!E.dataset.ok){e.preventDefault();$('#er2').textContent=tx.rien}});lie()}}
 
 // Réalisations : trier les projets par famille
-{const B=[...document.querySelectorAll('.fl button')],C=[...document.querySelectorAll('.pl .pj')],n=document.querySelector('[data-nb]');B.forEach(b=>b.addEventListener('click',()=>{let k=0;C.forEach(c=>{c.hidden=b.dataset.f!='tout'&&c.dataset.f!=b.dataset.f;k+=!c.hidden});B.forEach(x=>x.setAttribute('aria-pressed',x==b));n.textContent=n.dataset.nb.replace('{}',k)}))}
+{const B=[...document.querySelectorAll('.rz-fl button')],C=[...document.querySelectorAll('.rz-pl .pj')],n=document.querySelector('[data-nb]');B.forEach(b=>b.addEventListener('click',()=>{let k=0;C.forEach(c=>{c.hidden=b.dataset.f!='tout'&&c.dataset.f!=b.dataset.f;k+=!c.hidden});B.forEach(x=>x.setAttribute('aria-pressed',x==b));n.textContent=n.dataset.nb.replace('{}',k)}))}

@@ -153,7 +153,9 @@ async function assistant(req, e) {
   if (e.LIMITE && !(await e.LIMITE.limit({ key: req.headers.get('cf-connecting-ip') || '?' })).success) return json({ erreur: 'trop' }, 429);
   const c = await req.json().catch(() => ({})), m = nettoyer(c?.messages);
   if (!m.length) return json({ erreur: 'message' }, 400);
-  const consigne = FAITS + (c.langue === 'en' ? '\nLe visiteur lit le site anglais : réponds en anglais.' : '\nRéponds en français, sauf si le visiteur écrit dans une autre langue.');
+  const LANG = { en: ['anglais', 'En anglais, les pages s\'appellent Learn, Create, Equip, Work et Shop.'], de: ['allemand', 'Vouvoie avec « Sie ». Le e-book Pro existe en allemand (« KI im Beruf », 44 pages) ; Junior, Collège et Étudiants sont en anglais ; tout le reste est en français, et aucun cours en allemand n\'est prévu pour l\'instant. Alex répond en anglais ou en français. Les pages s\'appellent Lernen, Entwickeln, Ausstatten, Referenzen et Shop.'] };
+  const l = Object.hasOwn(LANG, c.langue) ? LANG[c.langue] : null;
+  const consigne = FAITS + (l ? `\nLe visiteur lit le site en ${l[0]} : écris toute ta réponse en ${l[0]}, sans un mot de français, sauf s'il écrit lui-même dans une autre langue. ${l[1]}` : '\nRéponds en français, sauf si le visiteur écrit dans une autre langue.');
   try {
     const r = await e.AI.run(e.MODELE, { messages: [{ role: 'system', content: consigne }, ...m], max_completion_tokens: 300, chat_template_kwargs: { enable_thinking: false } });
     const t = String(r?.choices?.[0]?.message?.content ?? r?.response ?? '').trim();
